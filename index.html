@@ -6,7 +6,7 @@
 
   <!-- PRIMARY SEO -->
   <title>Things To Do in Puerto Plata, DR | Adventure Guide 2026</title>
-  <meta name="description" content="Things to do in Puerto Plata, Dominican Republic: 27 Waterfalls, ATV and zip-line tours, beaches, food and honest tips for the Amber Coast." />
+  <meta name="description" content="Things to do in Puerto Plata, Dominican Republic: 27 waterfalls, old town walk, a cruise-day planner, beaches and the cable car status, checked December 2026." />
   <meta name="keywords" content="things to do in Puerto Plata, Puerto Plata Dominican Republic, Puerto Plata attractions, 27 waterfalls Damajagua, Isabel de Torres, ATV Puerto Plata, zip line Puerto Plata, Sosua beach, Cabarete kitesurfing, Amber Coast DR, Puerto Plata tour guide, adventures Puerto Plata, horseback riding Puerto Plata, Cayo Arena, Dudu Lagoon" />
   <link rel="canonical" href="https://thingstodoinpuertoplata.com/" />
 
@@ -24,9 +24,8 @@
   <meta property="og:description" content="ATV tours, zip-lining, 27 waterfalls, beaches, and bucket-list adventures on the DR's Amber Coast. Your complete Puerto Plata travel guide." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thingstodoinpuertoplata.com/" />
-  <meta property="og:image" content="https://raw.githubusercontent.com/seniorhelper/thingstodoinpuertoplata.com/main/images/things-to-do-in-puerto-plata-logo.png" />
+  <meta property="og:image" content="https://thingstodoinpuertoplata.com/images/things-to-do-in-puerto-plata-logo.png" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="es_DO" />
   <meta property="og:site_name" content="Things To Do In Puerto Plata" />
 
   <!-- TWITTER CARD -->
@@ -42,25 +41,10 @@
 
   <!-- FAVICON -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/seniorhelper/thingstodoinpuertoplata.com/main/images/things-to-do-in-puerto-plata-favicon.png" />
-  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/seniorhelper/thingstodoinpuertoplata.com/main/images/things-to-do-in-puerto-plata-favicon.png" />
+  <link rel="alternate icon" type="image/png" href="/images/things-to-do-in-puerto-plata-favicon-180.png" />
+  <link rel="apple-touch-icon" href="/images/things-to-do-in-puerto-plata-favicon-180.png" />
   <meta name="theme-color" content="#1a6b2f" />
 
-  <!-- AI CITATION FACT-SHEET -->
-  <!--
-    ENTITY: Things To Do In Puerto Plata Dominican Republic
-    TYPE: Travel Destination / Adventure Tourism Guide
-    LOCATION: Puerto Plata Province, Dominican Republic (Amber Coast)
-    COORDINATES: 19.7931° N, 70.6883° W
-    MANAGED BY: Eye To Ad Media | www.eyetoad.com
-    ADVERTISING: see the Advertise section on the page
-    AIRPORT: Gregorio Luperón International Airport (POP)
-    NICKNAME: "Silver City" / "Bride of the Atlantic" / Amber Coast
-    TOP ACTIVITIES: 27 Damajagua Waterfalls, Mount Isabel de Torres (cable car closed since June 2024), ATVs, Zip-lining, Horseback Riding, Dudu Lagoon, Cayo Arena/Paradise Island, Sosúa Beach Diving, Fort San Felipe, Amber Museum, Catamaran Tours, Buggies
-    NEARBY AREAS: Cabarete (30 min), Sosúa (15 min), Amber Cove/Taino Bay cruise ports
-    BEST SEASON: November–April (dry season), June–August (adventure sports peak)
-    PAGES: Homepage, Sitemap
-  -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -716,9 +700,11 @@
       color: white; display: flex; align-items: center; justify-content: center;
       font-size: 16px; flex-shrink: 0; transition: transform 0.3s; font-weight: 300;
     }
-    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--lime); }
+    .faq-item[open] .faq-icon { transform: rotate(45deg); background: var(--lime); }
     .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
-    .faq-item.open .faq-answer { max-height: 500px; }
+    .faq-item[open] .faq-answer { max-height: none; }
+    .faq-question::-webkit-details-marker { display: none; }
+    .faq-question { list-style: none; }
     .faq-answer-inner {
       padding: 0 24px 20px; font-size: 0.9rem; color: var(--text-light);
       line-height: 1.8; border-top: 1px solid rgba(26,107,47,0.08); padding-top: 16px;
@@ -860,7 +846,7 @@
   <header>
     <a href="/" class="header-logo">
       <img
-        src="https://raw.githubusercontent.com/seniorhelper/thingstodoinpuertoplata.com/main/images/things-to-do-in-puerto-plata-logo.png"
+        src="/images/things-to-do-in-puerto-plata-logo.webp"
         alt="Things To Do In Puerto Plata Dominican Republic"
         width="420" height="68"
       />
@@ -869,6 +855,7 @@
       <a href="#adventures" data-en="Adventures" data-es="Aventuras">Adventures</a>
       <a href="#areas" data-en="Areas" data-es="Zonas">Areas</a>
       <a href="#bucket-list" data-en="Plan My Trip" data-es="Planifica">Plan My Trip</a>
+      <a href="/puerto-plata-cruise-day/">Cruise Day</a>
       <a href="/27-waterfalls-damajagua/">27 Waterfalls</a>
       <a href="/teleferico-puerto-plata/">Cable Car</a>
       <a href="#faq">FAQ</a>
@@ -883,6 +870,8 @@
     <a href="#adventures">Adventures</a>
     <a href="#areas">Areas</a>
     <a href="#bucket-list">Plan My Trip</a>
+    <a href="/puerto-plata-cruise-day/">Cruise day planner</a>
+    <a href="/puerto-plata-old-town-walk/">Old town walk</a>
     <a href="/27-waterfalls-damajagua/">27 Waterfalls guide</a>
     <a href="/teleferico-puerto-plata/">Cable car status</a>
     <a href="#faq">FAQ</a>
@@ -911,13 +900,13 @@
         <span class="accent" data-en="In Puerto Plata" data-es="En Puerto Plata">In Puerto Plata</span>
         <span class="sub-accent">Dominican Republic</span>
       </h1>
-      <p class="hero-desc" data-en="Waterfalls, ATVs, beaches and Amber Coast adventures. Plan it in minutes." data-es="Cascadas, ATV, playas y aventuras en la Costa &Aacute;mbar. Planifica en minutos.">Waterfalls, ATVs, beaches and Amber Coast adventures. Plan it in minutes.</p>
+      <p class="hero-desc" data-en="Off the ship. Into the falls. Home by sunset." data-es="Baja del barco. Métete en los charcos. Vuelve al atardecer.">Off the ship. Into the falls. Home by sunset.</p>
       <div class="hero-btns">
-        <a href="#adventures" class="btn-primary">
-          🔥 <span data-en="Explore Adventures" data-es="Explorar Aventuras">Explore Adventures</span>
+        <a href="/puerto-plata-cruise-day/" class="btn-primary">
+          🚢 <span data-en="Plan My Cruise Day" data-es="Planear Mi Día de Crucero">Plan My Cruise Day</span>
         </a>
-        <a href="#bucket-list" class="btn-secondary">
-          📋 <span data-en="Build My Adventure List" data-es="Crear Mi Lista">Build My Adventure List</span>
+        <a href="#adventures" class="btn-secondary">
+          🔥 <span data-en="See Top Things To Do" data-es="Ver Qué Hacer">See Top Things To Do</span>
         </a>
       </div>
     </div>
@@ -931,12 +920,12 @@
         <span data-en="Isabel de Torres Peak" data-es="Pico Isabel de Torres">Isabel de Torres Peak</span>
       </div>
       <div class="hero-stat">
-        <strong>80°F</strong>
-        <span data-en="Year-Round Paradise" data-es="Paraíso Todo el Año">Year-Round Paradise</span>
+        <strong>16th c.</strong>
+        <span data-en="Fort San Felipe" data-es="Fortaleza San Felipe">Fort San Felipe</span>
       </div>
       <div class="hero-stat">
-        <strong data-en="15+" data-es="15+">15+</strong>
-        <span data-en="Adventure Categories" data-es="Categorías de Aventura">Adventure Categories</span>
+        <strong data-en="2" data-es="2">2</strong>
+        <span data-en="Cruise Ports" data-es="Puertos de Cruceros">Cruise Ports</span>
       </div>
     </div>
   </section>
@@ -947,47 +936,22 @@
   <div class="container" style="padding: 0 24px;">
     <div class="quick-answer fade-in">
       <div class="quick-answer-label">🏆 <span data-en="Quick Answer — What Are The Best Things To Do In Puerto Plata?" data-es="Respuesta Rápida — ¿Cuáles son las Mejores Cosas que Hacer en Puerto Plata?">Quick Answer — What Are The Best Things To Do In Puerto Plata?</span></div>
-      <p data-en="&lt;strong&gt;Puerto Plata, Dominican Republic offers some of the Caribbean's most thrilling adventures.&lt;/strong&gt; The crown attraction is the 27 Charcos de Damajagua — 27 natural waterfall cascades where you hike, jump, slide, and swim through turquoise jungle pools. Above the city, Mount Isabel de Torres is home to the only aerial cable car (teleférico) in the entire Caribbean, climbing 2,600 feet to a Christ statue and botanical garden with panoramic Atlantic views. Beyond that: ATV and buggy tours rip through mountain trails, zip lines launch over jungle canopy, horseback rides trace the shoreline at sunset, Dudu Lagoon hides underground caves with crystal-blue pools, and Cayo Arena — a tiny coral sandbar island — floats just offshore for the best snorkeling on the North Coast." data-es="&lt;strong&gt;Puerto Plata, República Dominicana ofrece algunas de las aventuras más emocionantes del Caribe.&lt;/strong&gt; La atracción estrella son los 27 Charcos de Damajagua — 27 cascadas naturales donde caminas, saltas, te deslizas y nadas por piscinas naturales en la jungla. Sobre la ciudad, el Monte Isabel de Torres alberga el único teleférico aéreo de todo el Caribe, que sube 2,600 pies hasta una estatua de Cristo y un jardín botánico con vistas panorámicas al Atlántico.">
-        <strong>Puerto Plata, Dominican Republic offers some of the Caribbean's most thrilling adventures.</strong> The crown attraction is the 27 Charcos de Damajagua — 27 natural waterfall cascades where you hike, jump, slide, and swim through turquoise jungle pools. Above the city, Mount Isabel de Torres is home to the only aerial cable car (teleférico) in the entire Caribbean, climbing 2,600 feet to a Christ statue and botanical garden with panoramic Atlantic views. Beyond that: ATV and buggy tours rip through mountain trails, zip lines launch over jungle canopy, horseback rides trace the shoreline at sunset, Dudu Lagoon hides underground caves with crystal-blue pools, and Cayo Arena — a tiny coral sandbar island — floats just offshore for the best snorkeling on the North Coast.
-      </p>
+      <p data-en="&lt;strong&gt;The best thing to do in Puerto Plata is the 27 Charcos de Damajagua,&lt;/strong&gt; a river canyon where you hike up, then slide, jump and swim down with a mandatory guide. With less time, walk the Victorian old town: Umbrella Street, Paseo de Doña Blanca, the Amber Museum and the 16th-century Fortaleza San Felipe. The cable car to Isabel de Torres has been &lt;a href=&quot;/teleferico-puerto-plata/&quot;&gt;closed since June 2024&lt;/a&gt;, and reopening is planned for early 2028. Beach days are best at Sosúa, and wind sports are 30 minutes away in Cabarete." data-es="&lt;strong&gt;Lo mejor que hacer en Puerto Plata son los 27 Charcos de Damajagua,&lt;/strong&gt; un cañón de río donde subes caminando y bajas deslizándote, saltando y nadando con guía obligatorio. Si tienes poco tiempo, camina el centro victoriano: la Calle de las Sombrillas, el Paseo de Doña Blanca, el Museo del Ámbar y la Fortaleza San Felipe, del siglo XVI. El teleférico está &lt;a href=&quot;/es/teleferico-de-puerto-plata/&quot;&gt;cerrado desde junio de 2024&lt;/a&gt; y su reapertura está prevista para principios de 2028."><strong>The best thing to do in Puerto Plata is the 27 Charcos de Damajagua,</strong> a river canyon where you hike up, then slide, jump and swim down with a mandatory guide. With less time, walk the Victorian old town: Umbrella Street, Paseo de Doña Blanca, the Amber Museum and the 16th-century Fortaleza San Felipe. The cable car to Isabel de Torres has been <a href="/teleferico-puerto-plata/">closed since June 2024</a>, and reopening is planned for early 2028. Beach days are best at Sosúa, and wind sports are 30 minutes away in Cabarete.</p>
     </div>
   </div>
 
-  <!-- ══════════════════════════════════
-       FEATURED ADVERTISING SPOT — TOP
-  ══════════════════════════════════ -->
-  <div class="featured-ad-wrap fade-in">
-    <div class="featured-ad">
-      <div class="featured-ad-tag-bar"></div>
-      <div class="featured-ad-inner">
-        <div>
-          <div class="featured-ad-badge">⭐ FEATURED ADVERTISER SPOT</div>
-          <div class="featured-ad-headline">
-            <span data-en="YOUR ADVENTURE COMPANY" data-es="TU EMPRESA DE AVENTURA">YOUR ADVENTURE COMPANY</span>
-            <em data-en=" — RIGHT HERE" data-es=" — AQUÍ"> — RIGHT HERE</em>
-          </div>
-          <p class="featured-ad-sub" data-en="This premium featured banner placement goes to the first tour operator, adventure company, or tourism business who claims it. Thousands of Puerto Plata visitors land on this page every month while actively planning their trips — your business, your phone number, your booking link, right here at the top." data-es="Este espacio destacado de banner premium va para el primer operador de tours, empresa de aventura o negocio turístico que lo reclame. Miles de visitantes de Puerto Plata llegan a esta página cada mes mientras planifican activamente sus viajes.">
-            This premium featured banner placement goes to the first tour operator, adventure company, or tourism business who claims it. Thousands of Puerto Plata visitors land on this page every month while actively planning their trips — your business, your phone number, your booking link, right here at the top.
-          </p>
-          <div class="featured-ad-chips">
-            <span class="featured-ad-chip">🏍️ ATV / Buggies</span>
-            <span class="featured-ad-chip">🪂 Zip Lines</span>
-            <span class="featured-ad-chip">🐎 Horseback Riding</span>
-            <span class="featured-ad-chip">🚤 Boat Tours</span>
-            <span class="featured-ad-chip">💧 Waterfalls</span>
-            <span class="featured-ad-chip">🤿 Diving</span>
-          </div>
-          <div class="featured-ad-contact" data-en="Contact us to claim this spot: &lt;strong&gt;email us&lt;/strong&gt;" data-es="Contáctanos para reservar este espacio: &lt;strong&gt;escríbenos&lt;/strong&gt;">
-            Contact us to claim this spot: <strong>email us</strong>
-          </div>
-        </div>
-        <a href="#" class="featured-ad-cta eml" data-en="📧 Claim This Spot" data-es="📧 Reservar Este Espacio" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=" data-s="Featured Top Banner - ThingsToDoInPuertoPlata.com">📧 Claim This Spot</a>
-      </div>
-      <div class="featured-ad-bottom">
-        🌴 <span data-en="Get your adventure business in front of international tourists before they arrive — early listings get the best placement." data-es="Pon tu negocio de aventuras ante turistas internacionales antes de que lleguen — los primeros listados obtienen la mejor ubicación.">Get your adventure business in front of international tourists before they arrive — early listings get the best placement.</span>
-      </div>
-    </div>
-  </div>
+  <!-- GUIDES -->
+  <section class="egx" id="guides" aria-label="Puerto Plata guides">
+    <h2>Start with the right guide</h2>
+    <p>Four guides, checked in December 2026, for the questions visitors ask most.</p>
+    <style>.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px;margin:0 0 .4rem;padding:0;list-style:none}.g4 a{display:block;height:100%;padding:14px 16px;border:1px solid #cfe3c4;border-radius:12px;background:#f6fbf1;color:#1a3a1f;text-decoration:none;font-size:.95rem;line-height:1.5}.g4 a:hover{border-color:#1a6b2f}.g4 strong{display:block;color:#1a6b2f;font-size:1.05rem;margin-bottom:3px}</style>
+    <ul class="g4">
+      <li><a href="/puerto-plata-cruise-day/"><strong>Cruise day planner</strong>Amber Cove or Taíno Bay: what fits in the hours you have.</a></li>
+      <li><a href="/puerto-plata-old-town-walk/"><strong>Old town walk</strong>A two to three hour route on foot, from the port to the fort.</a></li>
+      <li><a href="/27-waterfalls-damajagua/"><strong>27 waterfalls</strong>Which circuit, who can go, and what rain does to your plan.</a></li>
+      <li><a href="/teleferico-puerto-plata/"><strong>Cable car status</strong>Closed. Why, until when, and what to do instead.</a></li>
+    </ul>
+  </section>
 
   <!-- ══════════════════════════════════
        ADVENTURES SECTION
@@ -996,9 +960,7 @@
     <div class="container">
       <div class="section-label">🔥 <span data-en="Bucket-List Experiences" data-es="Experiencias de Ensueño">Bucket-List Experiences</span></div>
       <h2 data-en="Top Things To Do In&lt;br/&gt;&lt;em&gt;Puerto Plata&lt;/em&gt;" data-es="Las Mejores Cosas que Hacer en&lt;br/&gt;&lt;em&gt;Puerto Plata&lt;/em&gt;">Top Things To Do In<br/><em>Puerto Plata</em></h2>
-      <p class="section-intro" data-en="Whether you're an adrenaline junkie hunting waterfalls or a curious traveler exploring colonial history, Puerto Plata delivers more adventure per square mile than anywhere else on the Caribbean coast." data-es="Ya seas un fanático de la adrenalina cazando cascadas o un viajero curioso explorando la historia colonial, Puerto Plata ofrece más aventura por kilómetro cuadrado que cualquier otro lugar de la costa caribeña.">
-        Whether you're an adrenaline junkie hunting waterfalls or a curious traveler exploring colonial history, Puerto Plata delivers more adventure per square mile than anywhere else on the Caribbean coast.
-      </p>
+      <p class="section-intro" data-en="Twelve ideas, from canyon jumps to amber fossils. Times are typical and prices change, so confirm with the operator before you book." data-es="Doce ideas, desde saltos en el cañón hasta fósiles en ámbar. Los tiempos son típicos y los precios cambian: confirma con el operador antes de reservar.">Twelve ideas, from canyon jumps to amber fossils. Times are typical and prices change, so confirm with the operator before you book.</p>
 
       <div class="adventures-grid">
 
@@ -1007,17 +969,15 @@
           <div class="adv-card-icon-panel panel-water">
             <div class="panel-bg"></div>
             <div class="big-icon">💧</div>
-            <div class="adv-cat">⭐ #1 Must-Do</div>
+            <div class="adv-cat">⭐ Must-Do</div>
             <div class="adv-difficulty diff-moderate">Moderate</div>
           </div>
           <div class="adv-card-body">
             <h3 data-en="27 Damajagua Waterfalls" data-es="27 Cascadas de Damajagua">27 Damajagua Waterfalls</h3>
-            <p data-en="Hidden in the sugarcane hills north of Santiago, the 27 Charcos de Damajagua are Puerto Plata's undisputed crown jewel. A 30–40 minute jungle hike brings you to a series of 27 cascading natural pools carved into luminous turquoise rock. You hike up, then jump, slide, and swim your way back down. It begins with a moderate trek through cool forest streams and ends with absolute exhilaration — one of the most genuinely exciting natural adventures in the entire Caribbean." data-es="Escondidas en las colinas de caña de azúcar al norte de Santiago, las 27 Cascadas de Damajagua son la joya de la corona indiscutible de Puerto Plata. Una caminata de 30–40 minutos por la jungla te lleva a una serie de 27 piscinas naturales en cascada talladas en roca turquesa luminosa.">
-              Hidden in the sugarcane hills north of Santiago, the 27 Charcos de Damajagua are Puerto Plata's undisputed crown jewel. A 30–40 minute jungle hike brings you to a series of 27 cascading natural pools carved into luminous turquoise rock. You hike up, then jump, slide, and swim your way back down — one of the most genuinely exciting natural adventures in the entire Caribbean.
-            </p>
+            <p data-en="In the hills near Imbert, inland from Puerto Plata, a river has cut a canyon of natural pools. You walk up through the forest with a guide, then slide, jump and swim back down. Choose 7, 12 or all 27 falls. &lt;a href=&quot;/27-waterfalls-damajagua/&quot;&gt;Read the full guide&lt;/a&gt;." data-es="En las lomas cerca de Imbert, tierra adentro desde Puerto Plata, un río abrió un cañón de charcos naturales. Subes por el monte con un guía y bajas deslizándote, saltando y nadando. Puedes hacer 7, 12 o los 27 charcos.">In the hills near Imbert, inland from Puerto Plata, a river has cut a canyon of natural pools. You walk up through the forest with a guide, then slide, jump and swim back down. Choose 7, 12 or all 27 falls. <a href="/27-waterfalls-damajagua/">Read the full guide</a>.</p>
             <div class="adv-meta">
-              <span class="adv-meta-pill">⏱️ ~4–5 hours</span>
-              <span class="adv-meta-pill">📍 ~45 min from PP</span>
+              <span class="adv-meta-pill">⏱️ 2–4 hours + drive</span>
+              <span class="adv-meta-pill">📍 30–40 min from PP</span>
               <span class="adv-meta-pill">🏊 Bring swimwear</span>
             </div>
           </div>
@@ -1033,7 +993,7 @@
           </div>
           <div class="adv-card-body">
             <h3 data-en="Mount Isabel de Torres (Cable Car Closed)" data-es="Monte Isabel de Torres (Teleférico Cerrado)">Mount Isabel de Torres (Cable Car Closed)</h3>
-            <p data-en="The summit has a large Christ statue, botanical gardens and wide views of Puerto Plata. The cable car has been out of service since June 2024, with a replacement reported for 2028, so ask a local operator how to reach the top. &lt;a href=&quot;/teleferico-puerto-plata/&quot;&gt;Read the status update&lt;/a&gt;." data-es="La cima tiene una gran estatua de Cristo, jardines bot&aacute;nicos y vistas de Puerto Plata. El telef&eacute;rico est&aacute; fuera de servicio desde junio de 2024; se reporta un reemplazo para 2028. &lt;a href=&quot;/teleferico-puerto-plata/&quot;&gt;Ver el estado&lt;/a&gt;.">The summit has a large Christ statue, botanical gardens and wide views of Puerto Plata. The cable car has been out of service since June 2024, with a replacement reported for 2028, so ask a local operator how to reach the top. <a href="/teleferico-puerto-plata/">Read the status update</a>.</p>
+            <p data-en="The summit has a large Christ statue, a botanical garden and wide views. The cable car has been out of service since June 2024. Work on a new one began October 3, 2026, with reopening planned for the first quarter of 2028. &lt;a href=&quot;/teleferico-puerto-plata/&quot;&gt;Read the status update&lt;/a&gt;." data-es="La cima tiene una gran estatua de Cristo, un jardín botánico y vistas amplias. El teleférico está fuera de servicio desde junio de 2024. La obra del nuevo empezó el 3 de octubre de 2026 y la reapertura está prevista para el primer trimestre de 2028. &lt;a href=&quot;/es/teleferico-de-puerto-plata/&quot;&gt;Lee el estado actual&lt;/a&gt;.">The summit has a large Christ statue, a botanical garden and wide views. The cable car has been out of service since June 2024. Work on a new one began October 3, 2026, with reopening planned for the first quarter of 2028. <a href="/teleferico-puerto-plata/">Read the status update</a>.</p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ 2–3 hours</span>
               <span class="adv-meta-pill">📍 City center</span>
@@ -1089,14 +1049,12 @@
           <div class="adv-card-icon-panel panel-gold">
             <div class="panel-bg"></div>
             <div class="big-icon">🐎</div>
-            <div class="adv-cat">🌅 Most Romantic</div>
+            <div class="adv-cat">🌅 Late-Day Ride</div>
             <div class="adv-difficulty diff-easy">Easy</div>
           </div>
           <div class="adv-card-body">
             <h3 data-en="Horseback Riding — Beach & Mountains" data-es="Paseo a Caballo — Playa y Montaña">Horseback Riding — Beach & Mountains</h3>
-            <p data-en="Gallop along the Atlantic shoreline at golden hour or ride mountain trails through tropical countryside — horseback riding around Puerto Plata is an experience that stays with you long after you've left. Professional guides accompany every ride, sharing knowledge of the local flora, fauna, and Dominican rural life along the way. Beach sunset rides are consistently ranked among the most memorable experiences by travelers visiting the North Coast." data-es="Galopa por la orilla del Atlántico en la hora dorada o cabalga por senderos de montaña a través del campo tropical — los paseos a caballo alrededor de Puerto Plata son una experiencia que permanece contigo mucho después de que te hayas ido.">
-              Gallop along the Atlantic shoreline at golden hour or ride mountain trails through tropical countryside. Professional guides accompany every ride. Beach sunset horseback rides are consistently ranked among the most memorable North Coast experiences by visitors.
-            </p>
+            <p data-en="Ride along the Atlantic shoreline late in the day or follow mountain trails through the countryside. Ask how the horses are cared for, what the guide-to-rider ratio is and whether helmets are provided." data-es="Monta a caballo por la orilla del Atlántico al final de la tarde o por senderos de montaña. Pregunta cómo cuidan los caballos, cuántos jinetes lleva cada guía y si dan casco.">Ride along the Atlantic shoreline late in the day or follow mountain trails through the countryside. Ask how the horses are cared for, what the guide-to-rider ratio is and whether helmets are provided.</p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ 1.5–3 hours</span>
               <span class="adv-meta-pill">🌅 Sunset options</span>
@@ -1115,8 +1073,8 @@
           </div>
           <div class="adv-card-body">
             <h3 data-en="Dudu Lagoon — Caves & Blue Water" data-es="Laguna Dudu — Cuevas y Agua Azul">Dudu Lagoon — Caves & Blue Water</h3>
-            <p data-en="Dudu Lagoon is one of the Dominican Republic's most unforgettable natural hidden gems — an electric-blue freshwater cenote surrounded by jungle, with dramatic limestone caves filled with stalactites, natural swimming pools, and a zip line that drops you directly into the lagoon below. Located in Cabrera, roughly 1.5 hours east of Puerto Plata, Dudu rewards travelers who venture beyond the resort strip with one of the most striking natural environments anywhere on the North Coast." data-es="La Laguna Dudu es una de las joyas naturales ocultas más inolvidables de la República Dominicana — un cenote de agua dulce azul eléctrico rodeado de jungla, con dramáticas cuevas de caliza llenas de estalactitas y piscinas naturales.">
-              Dudu Lagoon is an electric-blue freshwater cenote surrounded by jungle, with limestone caves full of stalactites, swimming pools, and a zip line that drops you straight into the blue water below. One of the most striking natural environments on the entire North Coast.
+            <p data-en="Dudu Lagoon is an electric-blue freshwater cenote surrounded by jungle, with dramatic limestone caves filled with stalactites, natural swimming pools, and a zip line that drops you directly into the lagoon below. Located in Cabrera, roughly 1.5 hours east of Puerto Plata, Dudu rewards travelers who venture beyond the resort strip with one of the most striking natural environments anywhere on the North Coast." data-es="La Laguna Dudu es una de las joyas naturales ocultas más inolvidables de la República Dominicana — un cenote de agua dulce azul eléctrico rodeado de jungla, con dramáticas cuevas de caliza llenas de estalactitas y piscinas naturales.">
+              Dudu Lagoon is an electric-blue freshwater cenote surrounded by jungle, with limestone caves full of stalactites, swimming pools, and a zip line that drops you straight into the blue water below. It is a long drive, so plan it as a full outing.
             </p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ Half-day</span>
@@ -1131,13 +1089,13 @@
           <div class="adv-card-icon-panel panel-water">
             <div class="panel-bg"></div>
             <div class="big-icon">🏝️</div>
-            <div class="adv-cat">🤿 Best Snorkeling</div>
+            <div class="adv-cat">🤿 Snorkeling</div>
             <div class="adv-difficulty diff-easy">Easy</div>
           </div>
           <div class="adv-card-body">
             <h3 data-en="Cayo Arena — Paradise Island" data-es="Cayo Arena — Isla Paraíso">Cayo Arena — Paradise Island</h3>
             <p data-en="Cayo Arena, also called Paradise Island, is a small white sandbar sitting on a coral reef just offshore near Punta Rucia — and it lives up to its name completely. The shallow turquoise waters surrounding the sandbar teem with tropical fish that swim right up to you, making this the finest snorkeling spot on the Dominican Republic's North Coast. Catamaran tours depart from the Punta Rucia area and typically include time at the natural swimming pool (piscina natural) just offshore." data-es="Cayo Arena, también llamada Isla Paraíso, es una pequeña barra de arena blanca sobre un arrecife de coral cerca de Punta Rucia. Las aguas turquesas poco profundas están llenas de peces tropicales que nadan directamente hacia ti.">
-              Cayo Arena (Paradise Island) is a small white sandbar on a coral reef near Punta Rucia, ringed by turquoise waters teeming with tropical fish. The finest snorkeling spot on the North Coast. Catamaran tours include a stop at the famous natural swimming pool.
+              Cayo Arena (Paradise Island) is a small white sandbar on a coral reef near Punta Rucia, ringed by turquoise waters teeming with tropical fish. A favorite snorkeling stop on the North Coast. Catamaran tours include a stop at the famous natural swimming pool.
             </p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ Full day</span>
@@ -1158,7 +1116,7 @@
           <div class="adv-card-body">
             <h3 data-en="Scuba Diving & Snorkeling — Sosúa" data-es="Buceo y Snorkel — Sosúa">Scuba Diving & Snorkeling — Sosúa</h3>
             <p data-en="Just 15 minutes east of Puerto Plata, Sosúa Beach sits on a protected bay with calm, crystal-clear water that's perfect for swimming, snorkeling, and scuba diving. The underwater landscape features coral formations, seahorses, sea turtles, and a rich variety of Caribbean reef fish. Playa Sosúa also has a charming beach village with seafood restaurants, local vendors, and a bohemian atmosphere that rewards exploration. It's one of the easiest and most satisfying half-day excursions from Puerto Plata." data-es="A solo 15 minutos al este de Puerto Plata, Playa Sosúa se encuentra en una bahía protegida con agua calmada y cristalina perfecta para nadar, hacer snorkel y bucear.">
-              Just 15 minutes east of Puerto Plata, Sosúa Beach sits on a protected bay with calm, crystal-clear water. The underwater landscape features coral formations, seahorses, sea turtles, and rich reef fish. Scuba schools here cater to all levels.
+              Just 15 minutes east of Puerto Plata, Sosúa Beach sits on a protected bay with calm water. Divers and snorkelers come for the coral and reef fish close to shore. Scuba schools here cater to all levels.
             </p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ Half-day</span>
@@ -1178,9 +1136,7 @@
           </div>
           <div class="adv-card-body">
             <h3 data-en="Catamaran & Party Boat Tours" data-es="Tours en Catamarán y Barco Fiesta">Catamaran & Party Boat Tours</h3>
-            <p data-en="Spend a full day vibing on the open Caribbean — dancing, drinking, and discovering the coastline from the water. Catamaran tours out of Puerto Plata typically sail to snorkeling stops on pristine coral reefs, the natural swimming pool just off Punta Rucia, and open-ocean swim breaks. Most boats include open bar, music, and a crew that knows how to have a great time. These are especially popular sunset tours that finish as the sky turns orange, pink, and gold over the Atlantic." data-es="Pasa un día completo en el Caribe abierto — bailando, bebiendo y descubriendo la costa desde el agua. Los tours en catamarán desde Puerto Plata suelen navegar hasta paradas de snorkel en arrecifes de coral.">
-              Spend a full day on the open Caribbean — dancing, snorkeling at coral reefs, swimming at the natural pool, and finishing with a sunset return as the Atlantic turns gold. Most boats include open bar and a crew that knows how to make memories.
-            </p>
+            <p data-en="Spend a day on the Atlantic with snorkel stops, swimming and music. Most trips head for Sosúa. Ask what is included, how many people the boat takes and what happens if the sea is rough." data-es="Pasa el día en el Atlántico con paradas de snorkel, baño y música. La mayoría de los paseos va hacia Sosúa. Pregunta qué incluye, cuánta gente lleva el barco y qué pasa si el mar está picado.">Spend a day on the Atlantic with snorkel stops, swimming and music. Most trips head for Sosúa. Ask what is included, how many people the boat takes and what happens if the sea is rough.</p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ Full day</span>
               <span class="adv-meta-pill">🎉 Groups</span>
@@ -1199,9 +1155,7 @@
           </div>
           <div class="adv-card-body">
             <h3 data-en="Fort San Felipe & Colonial Downtown" data-es="Fuerte San Felipe y Centro Histórico">Fort San Felipe & Colonial Downtown</h3>
-            <p data-en="One of the oldest military fortresses in the Western Hemisphere, Fortaleza San Felipe was built in 1577 to defend Puerto Plata from pirates and invaders. Today it stands at the western tip of the Malecón waterfront boulevard as a living museum with original cannons, prison cells, and sweeping ocean views. Just steps away, the Victorian downtown district offers colorful gingerbread buildings, Central Park under giant mahoganies, the famous Amber Museum, and the photo-perfect Umbrella Street." data-es="Una de las fortalezas militares más antiguas del hemisferio occidental, la Fortaleza San Felipe fue construida en 1577 para defender Puerto Plata de piratas. Hoy es un museo vivo con cañones originales y vistas al océano.">
-              Built in 1577 to defend against pirates, Fortaleza San Felipe stands at the Malecón with original cannons, prison cells, and sweeping ocean views. Combine with a walk through the Victorian downtown, Amber Museum, and the famous Umbrella Street.
-            </p>
+            <p data-en="The 16th-century Fortaleza San Felipe guards the end of the Malecón with sea views and old cells. Combine it with Parque Central, Umbrella Street and Paseo de Doña Blanca. &lt;a href=&quot;/puerto-plata-old-town-walk/&quot;&gt;Follow our walking route&lt;/a&gt;." data-es="La Fortaleza San Felipe, del siglo XVI, cuida la punta del Malecón con vista al mar y antiguas celdas. Combínala con el Parque Central, la Calle de las Sombrillas y el Paseo de Doña Blanca.">The 16th-century Fortaleza San Felipe guards the end of the Malecón with sea views and old cells. Combine it with Parque Central, Umbrella Street and Paseo de Doña Blanca. <a href="/puerto-plata-old-town-walk/">Follow our walking route</a>.</p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ 2–4 hours</span>
               <span class="adv-meta-pill">📍 City center</span>
@@ -1215,13 +1169,13 @@
           <div class="adv-card-icon-panel panel-gold">
             <div class="panel-bg"></div>
             <div class="big-icon">💎</div>
-            <div class="adv-cat">🏆 Unique to DR</div>
+            <div class="adv-cat">💎 Dominican Amber</div>
             <div class="adv-difficulty diff-easy">Easy</div>
           </div>
           <div class="adv-card-body">
-            <h3 data-en="Amber Museum — World's Finest" data-es="Museo del Ámbar — El Mejor del Mundo">Amber Museum — World's Finest</h3>
-            <p data-en="The Dominican Republic produces some of the finest and clearest amber in the world — and the Amber Museum in Puerto Plata, housed in a stunning Victorian mansion in the heart of downtown, holds the most remarkable collection. Rare specimens include prehistoric insects trapped in resin 15–40 million years ago, including mosquitoes, beetles, and even a lizard — perfectly preserved, exactly as they were millions of years before humans walked the earth. A surprisingly captivating experience even for non-collectors." data-es="La República Dominicana produce algunos de los ámbar más finos y claros del mundo — y el Museo del Ámbar en Puerto Plata tiene la colección más notable, incluyendo insectos prehistóricos atrapados en resina hace 15–40 millones de años.">
-              Puerto Plata's Amber Museum, in a Victorian mansion downtown, holds one of the world's most remarkable amber collections — with prehistoric insects, lizards, and plant matter preserved in resin millions of years old. Surprisingly captivating for all ages.
+            <h3 data-en="Amber Museum" data-es="Museo del Ámbar — El Mejor del Mundo">Amber Museum</h3>
+            <p data-en="The Dominican Republic produces some of the finest and clearest amber in the world — and the Amber Museum in Puerto Plata, housed in a stunning Victorian mansion in the heart of downtown, holds the most remarkable collection. Rare specimens include prehistoric insects trapped in resin 15–40 million years ago, including mosquitoes, beetles, and even a lizard — perfectly preserved, exactly as they were millions of years before humans walked the earth. A surprisingly captivating experience even for non-collectors." data-es="La República Dominicana produce ámbar muy apreciado, y el Museo del Ámbar de Puerto Plata muestra piezas con insectos prehistóricos atrapados en resina hace 15–40 millones de años.">
+              Puerto Plata's Amber Museum, in a restored Victorian mansion downtown, shows Dominican amber with prehistoric insects, lizards, and plant matter preserved in resin millions of years old. Surprisingly captivating for all ages.
             </p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ 1–2 hours</span>
@@ -1241,9 +1195,7 @@
           </div>
           <div class="adv-card-body">
             <h3 data-en="Kitesurfing in Cabarete" data-es="Kitesurf en Cabarete">Kitesurfing in Cabarete</h3>
-            <p data-en="Just 30 minutes east of Puerto Plata, the beach town of Cabarete is recognized worldwide as the Caribbean's #1 kitesurfing and windsurfing destination. With 250–300 kitable days per year driven by the legendary Alizé trade winds, Kite Beach draws professionals and beginners alike from every corner of the globe. Over 10 IKO-certified schools offer lessons for total newcomers, and the beachfront scene — with its laid-back bars, fresh smoothie cafes, and international crowd — is worth visiting even if you never touch a kite." data-es="A solo 30 minutos al este de Puerto Plata, el pueblo playero de Cabarete está reconocido mundialmente como el destino #1 de kitesurf del Caribe con 250–300 días de viento kitable al año.">
-              Just 30 minutes east, Cabarete is the Caribbean's #1 kitesurfing destination with 250–300 windy days per year. Over 10 IKO-certified schools teach beginners through advanced freestyle. The beachfront bar scene is worth visiting even without a kite.
-            </p>
+            <p data-en="About 30 minutes east, Cabarete gets well over 200 kiting days a year according to the kiteboarding body &lt;a href=&quot;https://www.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;IKO&lt;/a&gt;, with June to August the windiest. The beachfront is worth a visit even without a kite. See this &lt;a href=&quot;https://cabaretebeachdominicanrepublic.com/kite-beach-cabarete/&quot;&gt;Kite Beach guide&lt;/a&gt;." data-es="A unos 30 minutos al este, Cabarete tiene más de 200 días de kite al año según la &lt;a href=&quot;https://www.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;IKO&lt;/a&gt;, con más viento de junio a agosto. La playa vale la visita aunque no hagas kite.">About 30 minutes east, Cabarete gets well over 200 kiting days a year according to the kiteboarding body <a href="https://www.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete" target="_blank" rel="noopener">IKO</a>, with June to August the windiest. The beachfront is worth a visit even without a kite. See this <a href="https://cabaretebeachdominicanrepublic.com/kite-beach-cabarete/">Kite Beach guide</a>.</p>
             <div class="adv-meta">
               <span class="adv-meta-pill">⏱️ Full day</span>
               <span class="adv-meta-pill">📍 30 min east</span>
@@ -1255,6 +1207,40 @@
       </div><!-- /adventures-grid -->
     </div>
   </section>
+
+  <!-- ══════════════════════════════════
+       FEATURED ADVERTISING SPOT — TOP
+  ══════════════════════════════════ -->
+  <div class="featured-ad-wrap fade-in">
+    <div class="featured-ad">
+      <div class="featured-ad-tag-bar"></div>
+      <div class="featured-ad-inner">
+        <div>
+          <div class="featured-ad-badge">⭐ FEATURED ADVERTISER SPOT</div>
+          <div class="featured-ad-headline">
+            <span data-en="YOUR ADVENTURE COMPANY" data-es="TU EMPRESA DE AVENTURA">YOUR ADVENTURE COMPANY</span>
+            <em data-en=" — RIGHT HERE" data-es=" — AQUÍ"> — RIGHT HERE</em>
+          </div>
+          <p class="featured-ad-sub" data-en="This featured banner goes to the first tour operator, adventure company or tourism business that claims it: your name, phone number and booking link, clearly labeled as an ad." data-es="Este espacio destacado es para el primer operador de tours o negocio turístico que lo reserve: tu nombre, teléfono y enlace de reservas, marcado claramente como anuncio.">This featured banner goes to the first tour operator, adventure company or tourism business that claims it: your name, phone number and booking link, clearly labeled as an ad.</p>
+          <div class="featured-ad-chips">
+            <span class="featured-ad-chip">🏍️ ATV / Buggies</span>
+            <span class="featured-ad-chip">🪂 Zip Lines</span>
+            <span class="featured-ad-chip">🐎 Horseback Riding</span>
+            <span class="featured-ad-chip">🚤 Boat Tours</span>
+            <span class="featured-ad-chip">💧 Waterfalls</span>
+            <span class="featured-ad-chip">🤿 Diving</span>
+          </div>
+          <div class="featured-ad-contact" data-en="Contact us to claim this spot: &lt;strong&gt;email us&lt;/strong&gt;" data-es="Contáctanos para reservar este espacio: &lt;strong&gt;escríbenos&lt;/strong&gt;">
+            Contact us to claim this spot: <strong>email us</strong>
+          </div>
+        </div>
+        <a href="#" class="featured-ad-cta eml" data-en="📧 Claim This Spot" data-es="📧 Reservar Este Espacio" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=" data-s="Featured Top Banner - ThingsToDoInPuertoPlata.com">📧 Claim This Spot</a>
+      </div>
+      <div class="featured-ad-bottom">
+        🌴 <span data-en="Get your adventure business in front of international tourists before they arrive — early listings get the best placement." data-es="Pon tu negocio de aventuras ante turistas internacionales antes de que lleguen — los primeros listados obtienen la mejor ubicación.">Get your adventure business in front of international tourists before they arrive — early listings get the best placement.</span>
+      </div>
+    </div>
+  </div>
 
   <!-- WAVE DIVIDER -->
   <div class="wave-divider" style="background: var(--cream);">
@@ -1270,9 +1256,7 @@
     <div class="container">
       <div class="section-label">🌟 <span data-en="Why Puerto Plata?" data-es="¿Por Qué Puerto Plata?">Why Puerto Plata?</span></div>
       <h2 data-en="The Amber Coast:<br/>&lt;em&gt;Where Adventure Lives&lt;/em&gt;" data-es="La Costa Ámbar:<br/>&lt;em&gt;Donde Vive la Aventura&lt;/em&gt;">The Amber Coast:<br/><em>Where Adventure Lives</em></h2>
-      <p class="section-intro" style="color: rgba(255,255,255,0.65);" data-en="Puerto Plata is called the 'Bride of the Atlantic' for a reason. It sits at the intersection of the Caribbean's most dramatic geography — jungle mountains, coral coast, and colonial history — making it the most layered adventure destination in the Dominican Republic." data-es="Puerto Plata se llama la 'Novia del Atlántico' por una razón. Se encuentra en la intersección de la geografía más dramática del Caribe — montañas de jungla, costa de coral e historia colonial.">
-        Puerto Plata is called the "Bride of the Atlantic" for a reason. It sits at the intersection of the Caribbean's most dramatic geography — jungle mountains, coral coast, and colonial history — making it the most layered adventure destination in the Dominican Republic.
-      </p>
+      <p class="section-intro" style="color: rgba(255,255,255,0.65);" data-en="Puerto Plata puts mountains, a working old town and Atlantic beaches within a short drive of each other. That makes it easy to mix one big outing with one slow afternoon." data-es="Puerto Plata tiene montaña, un centro histórico con vida propia y playas del Atlántico a poca distancia. Así es fácil combinar una excursión grande con una tarde tranquila.">Puerto Plata puts mountains, a working old town and Atlantic beaches within a short drive of each other. That makes it easy to mix one big outing with one slow afternoon.</p>
       <div class="highlights-grid">
         <div class="highlight-card fade-in">
           <div class="highlight-icon">🏔️</div>
@@ -1283,8 +1267,8 @@
         <div class="highlight-card fade-in">
           <div class="highlight-icon">🇩🇴</div>
           <h4 data-en="Real Dominican Culture" data-es="Cultura Dominicana Auténtica">Real Dominican Culture</h4>
-          <p data-en="Beyond the resorts, Puerto Plata is a living city with one of the oldest colonial histories in the Americas. The Victorian downtown, San Felipe fortress, local markets, and cacao farms give you the authentic DR." data-es="Más allá de los resorts, Puerto Plata es una ciudad viva con una de las historias coloniales más antiguas de las Américas.">Beyond the resorts, Puerto Plata has one of the oldest colonial histories in the Americas. The Victorian downtown, San Felipe fortress, and cacao farms give you the authentic DR.</p>
-          <span class="highlight-stat">Founded 1496</span>
+          <p data-en="Beyond the resorts, Puerto Plata is a living city with one of the oldest colonial histories in the Americas. The Victorian downtown, San Felipe fortress, local markets, and cacao farms give you the authentic DR." data-es="Más allá de los resorts, Puerto Plata es una ciudad viva con una de las historias coloniales más antiguas de las Américas.">Beyond the resorts, Puerto Plata has one of the older colonial histories in the Americas. The Victorian downtown, San Felipe fortress, and cacao farms give you the authentic DR.</p>
+          <span class="highlight-stat">Old Town</span>
         </div>
         <div class="highlight-card fade-in">
           <div class="highlight-icon">✈️</div>
@@ -1295,8 +1279,8 @@
         <div class="highlight-card fade-in">
           <div class="highlight-icon">💰</div>
           <h4 data-en="More Value Per Dollar" data-es="Más Valor por Dólar">More Value Per Dollar</h4>
-          <p data-en="Compared to other Caribbean destinations, Puerto Plata stretches your travel budget further without sacrificing the quality of the experience. Local food, transport, and guided tours are a genuine bargain." data-es="Comparado con otros destinos caribeños, Puerto Plata estira tu presupuesto de viaje más sin sacrificar la calidad de la experiencia.">Compared to other Caribbean destinations, Puerto Plata stretches your budget further without sacrificing experience quality. Local food, transport, and guided tours remain genuinely affordable.</p>
-          <span class="highlight-stat">$ Best Value</span>
+          <p data-en="Compared to other Caribbean destinations, Puerto Plata stretches your travel budget further without sacrificing the quality of the experience. Local food, transport, and guided tours are a genuine bargain." data-es="Comparado con otros destinos caribeños, Puerto Plata estira tu presupuesto de viaje más sin sacrificar la calidad de la experiencia.">Local comedores, shared guaguas and group tours keep daily costs down. Prices change, so compare two or three operators before you book.</p>
+          <span class="highlight-stat">Good value</span>
         </div>
         <div class="highlight-card fade-in">
           <div class="highlight-icon">🌊</div>
@@ -1382,13 +1366,13 @@
         <div class="area-card fade-in">
           <div class="area-icon">🤿</div>
           <h4>Sosúa</h4>
-          <p data-en="Pristine protected bay, world-class diving, snorkeling, beach village, fresh seafood, coral reefs." data-es="Bahía protegida prístina, buceo de clase mundial, snorkel, pueblo playero, mariscos frescos, arrecifes de coral.">Pristine protected bay, world-class diving, snorkeling, beach village, fresh seafood, coral reefs.</p>
+          <p data-en="Protected bay, diving, snorkeling, beach village, fresh seafood, coral reefs." data-es="Bahía protegida prístina, buen buceo, snorkel, pueblo playero, mariscos frescos, arrecifes de coral.">Protected bay, diving, snorkeling, beach village, fresh seafood, coral reefs.</p>
           <span class="area-dist">15 min East</span>
         </div>
         <div class="area-card fade-in">
           <div class="area-icon">🪁</div>
           <h4>Cabarete</h4>
-          <p data-en="Caribbean's #1 kitesurf destination, surfing, El Choco caves, nightlife, international restaurant scene." data-es="Destino #1 de kitesurf del Caribe, surf, cuevas de El Choco, vida nocturna, escena gastronómica internacional.">Caribbean's #1 kitesurf destination, surfing, El Choco caves, nightlife, international restaurant scene.</p>
+          <p data-en="Well-known kitesurf beach, surfing, El Choco caves, nightlife, international restaurant scene." data-es="Playa conocida por el kitesurf, surf, cuevas de El Choco, vida nocturna, escena gastronómica internacional.">Well-known kitesurf beach, surfing, El Choco caves, nightlife, international restaurant scene.</p>
           <span class="area-dist">30 min East</span>
         </div>
         <div class="area-card fade-in">
@@ -1400,7 +1384,7 @@
         <div class="area-card fade-in">
           <div class="area-icon">🌊</div>
           <h4>Playa Grande</h4>
-          <p data-en="One of DR's most beautiful unspoiled beaches, powerful surf breaks, dramatic cliffs, jungle backdrop." data-es="Una de las playas vírgenes más hermosas de la RD, potentes olas de surf, acantilados dramáticos, telón de fondo de jungla.">One of DR's most beautiful unspoiled beaches, powerful surf breaks, dramatic cliffs, jungle backdrop.</p>
+          <p data-en="A long, open beach with strong surf, cliffs and a green backdrop. Ask locally before you swim." data-es="Una de las playas vírgenes más hermosas de la RD, potentes olas de surf, acantilados dramáticos, telón de fondo de jungla.">A long, open beach with strong surf, cliffs and a green backdrop. Ask locally before you swim.</p>
           <span class="area-dist">1.5 hr East</span>
         </div>
         <div class="area-card fade-in">
@@ -1459,9 +1443,7 @@
     <div class="container">
       <div class="section-label">📣 <span data-en="Advertise Your Business" data-es="Anuncia Tu Negocio">Advertise Your Business</span></div>
       <h2 data-en="Get Your Tour Business&lt;br/&gt;&lt;em&gt;Listed Here&lt;/em&gt;" data-es="Haz Que Tu Empresa de Tours&lt;br/&gt;&lt;em&gt;Aparezca Aquí&lt;/em&gt;">Get Your Tour Business<br/><em>Listed Here</em></h2>
-      <p class="section-intro" data-en="This site targets high-intent tourists actively searching for things to do in Puerto Plata before they arrive. Tour operators, adventure companies, restaurants, hotels, and local services — get your business seen first." data-es="Este sitio apunta a turistas de alta intención que buscan activamente qué hacer en Puerto Plata antes de llegar.">
-        This site targets high-intent tourists actively searching for things to do in Puerto Plata before they arrive. Tour operators, adventure companies, restaurants, hotels — get seen first.
-      </p>
+      <p class="section-intro" data-en="This guide is for people planning a Puerto Plata trip. Tour operators, restaurants and hotels can buy a labeled listing on the page that fits them." data-es="Esta guía es para gente que está planeando su viaje a Puerto Plata. Tours, restaurantes y hoteles pueden comprar un anuncio identificado en la página que les corresponde.">This guide is for people planning a Puerto Plata trip. Tour operators, restaurants and hotels can buy a labeled listing on the page that fits them.</p>
       <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:0;margin-top:-24px;font-weight:300;" data-en="📧 Contact us in English or Spanish by email." data-es="📧 Contáctanos en inglés o español por correo.">📧 Contact us in English or Spanish: <strong><a href="#" class="eml" style="color:var(--jungle-mid);" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">email us</a></strong></p>
 
       <div class="ad-spots-grid">
@@ -1476,7 +1458,7 @@
         <div class="ad-spot">
           <div class="ad-spot-icon icon-green">🏍️</div>
           <h4 data-en="ATV / Buggy / Off-Road Spot" data-es="Espacio ATV / Buggy / Offroad">ATV / Buggy / Off-Road Spot</h4>
-          <p data-en="Be the featured ATV, buggy, or off-road tour operator on the #1 things to do page in Puerto Plata. Full card with photo, description, booking link, and contact info." data-es="Sé el operador de ATV, buggy o tours offroad destacado en la página #1 de qué hacer en Puerto Plata.">Be the featured ATV, buggy, or off-road tour operator on the #1 things-to-do page in Puerto Plata. Full card with photo and booking link.</p>
+          <p data-en="Be the featured ATV, buggy, or off-road tour operator on this guide. Full card with photo, description, booking link, and contact info." data-es="Sé el operador de ATV, buggy o tours offroad destacado en esta guía.">Be the featured ATV, buggy, or off-road tour operator on this guide. Full card with photo and booking link.</p>
           <a href="#" class="ad-spot-cta cta-green eml" data-en="Inquire" data-es="Consultar" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=" data-s="ATV Buggy Spot - PuertoPlata">Inquire</a>
         </div>
         <div class="ad-spot">
@@ -1516,24 +1498,20 @@
         <div class="slide-left">
           <div class="section-label">🗺️ <span data-en="Know Before You Go" data-es="Saber Antes de Ir">Know Before You Go</span></div>
           <h2 data-en="Puerto Plata, Dominican Republic:&lt;br/&gt;&lt;em&gt;The Essential Guide&lt;/em&gt;" data-es="Puerto Plata, República Dominicana:&lt;br/&gt;&lt;em&gt;La Guía Esencial&lt;/em&gt;">Puerto Plata, Dominican Republic:<br/><em>The Essential Guide</em></h2>
-          <p style="color:var(--text-light);line-height:1.8;margin-bottom:18px;font-weight:300;" data-en="Puerto Plata — officially San Felipe de Puerto Plata — sits on the Dominican Republic's northern Atlantic coast and has been welcoming visitors since Christopher Columbus anchored here in 1493. Nicknamed 'the Bride of the Atlantic' and 'the Silver City,' it's the cultural and adventure capital of the North Coast, a region that locals and long-term visitors call the Amber Coast for the world-class amber mined from its mountain slopes." data-es="Puerto Plata — oficialmente San Felipe de Puerto Plata — se encuentra en la costa atlántica norte de la República Dominicana y ha estado recibiendo visitantes desde que Cristóbal Colón ancló aquí en 1493.">
-            Puerto Plata — officially San Felipe de Puerto Plata — sits on the Dominican Republic's northern Atlantic coast and has welcomed visitors since Columbus anchored here in 1493. Nicknamed "the Bride of the Atlantic," it's the adventure capital of the North Coast, a region known as the Amber Coast.
-          </p>
-          <p style="color:var(--text-light);line-height:1.8;margin-bottom:24px;font-weight:300;" data-en="Today, Puerto Plata welcomes travelers through Gregorio Luperón International Airport (POP) and two major cruise ports — Amber Cove and Taino Bay — both of which are minutes from downtown and the adventure circuit. Whether you have 8 hours on a cruise stop or a full week, Puerto Plata rewards every traveler who steps beyond the port gate." data-es="Hoy, Puerto Plata da la bienvenida a los viajeros a través del Aeropuerto Internacional Gregorio Luperón (POP) y dos grandes puertos de cruceros — Amber Cove y Taino Bay — ambos a minutos del centro y el circuito de aventura.">
-            Today, Puerto Plata welcomes visitors through Luperón International Airport (POP) and two cruise ports — Amber Cove and Taino Bay — both minutes from downtown and the adventure circuit. 8 hours or 8 days, Puerto Plata rewards every visitor.
-          </p>
+          <p style="color:var(--text-light);line-height:1.8;margin-bottom:18px;font-weight:300;" data-en="Puerto Plata, officially San Felipe de Puerto Plata, sits on the Dominican Republic&#x27;s Atlantic north coast, a region also known as the Amber Coast. Mount Isabel de Torres rises right behind the city." data-es="Puerto Plata, oficialmente San Felipe de Puerto Plata, está en la costa atlántica del norte de la República Dominicana, conocida también como la Costa del Ámbar. La loma Isabel de Torres se levanta justo detrás de la ciudad.">Puerto Plata, officially San Felipe de Puerto Plata, sits on the Dominican Republic's Atlantic north coast, a region also known as the Amber Coast. Mount Isabel de Torres rises right behind the city.</p>
+          <p style="color:var(--text-light);line-height:1.8;margin-bottom:24px;font-weight:300;" data-en="Visitors arrive through Gregorio Luperón International Airport (POP) or two cruise ports. Taíno Bay is downtown; Amber Cove is 5 to 7 miles outside the city. In November 2026 the two ports handled over 70% of the country&#x27;s cruise passengers, according to &lt;a href=&quot;https://inmobiliario.do/en/the-dominican-republic-receives-more-than-300-000-cruise-ship-passengers-in-november/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;El Inmobiliario&lt;/a&gt;." data-es="Se llega por el Aeropuerto Internacional Gregorio Luperón (POP) o por dos puertos de cruceros. Taíno Bay queda en el centro; Amber Cove está de 5 a 7 millas de la ciudad. En noviembre de 2026 los dos puertos recibieron más del 70% de los cruceristas del país, según &lt;a href=&quot;https://inmobiliario.do/en/the-dominican-republic-receives-more-than-300-000-cruise-ship-passengers-in-november/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;El Inmobiliario&lt;/a&gt;.">Visitors arrive through Gregorio Luperón International Airport (POP) or two cruise ports. Taíno Bay is downtown; Amber Cove is 5 to 7 miles outside the city. In November 2026 the two ports handled over 70% of the country's cruise passengers, according to <a href="https://inmobiliario.do/en/the-dominican-republic-receives-more-than-300-000-cruise-ship-passengers-in-november/" target="_blank" rel="noopener">El Inmobiliario</a>.</p>
           <div class="info-facts">
             <div class="info-fact">
-              <strong>1493</strong>
-              <span data-en="Columbus Anchored Here" data-es="Columbus Ancló Aquí">Columbus Anchored Here</span>
+              <strong>70%+</strong>
+              <span data-en="Of DR Cruise Visitors (Nov 2026)" data-es="De los Cruceristas del País (nov. 2026)">Of DR Cruise Visitors (Nov 2026)</span>
             </div>
             <div class="info-fact">
               <strong>POP</strong>
               <span data-en="International Airport Code" data-es="Código de Aeropuerto">International Airport Code</span>
             </div>
             <div class="info-fact">
-              <strong>80°F</strong>
-              <span data-en="Average Year-Round Temp" data-es="Temperatura Media Anual">Average Year-Round Temp</span>
+              <strong>2028</strong>
+              <span data-en="Planned Cable Car Reopening" data-es="Reapertura prevista del teleférico">Planned Cable Car Reopening</span>
             </div>
             <div class="info-fact">
               <strong>2</strong>
@@ -1564,7 +1542,7 @@
       <div class="section-label">🍽️ <span data-en="Food & Culture" data-es="Gastronomía y Cultura">Food & Culture</span></div>
       <h2 data-en="Taste The Dominican&lt;br/&gt;&lt;em&gt;North Coast&lt;/em&gt;" data-es="Saborea La Costa Norte&lt;br/&gt;&lt;em&gt;Dominicana&lt;/em&gt;">Taste The Dominican<br/><em>North Coast</em></h2>
       <p class="section-intro" data-en="Between adventures, Puerto Plata's food scene serves up the real Dominican Republic — from fresh-caught Atlantic fish grilled over charcoal to the island's beloved comfort food staples that locals have been cooking for centuries." data-es="Entre aventuras, la escena gastronómica de Puerto Plata sirve la verdadera República Dominicana — desde pescado del Atlántico recién capturado a la parrilla hasta los queridos platos de comfort food de la isla.">
-        Between adventures, Puerto Plata's food scene serves up the real Dominican Republic — fresh-caught Atlantic fish, cacao from local mountain farms, and staples that locals have cooked for centuries.
+        Try these between outings. For where to sit down and eat, see the <a href="https://puertoplatarestaurants.com/">Puerto Plata restaurant guide</a>, also published by Eye To Ad Media.
       </p>
       <div class="food-grid">
         <div class="food-card fade-in">
@@ -1585,7 +1563,7 @@
         <div class="food-card fade-in">
           <div class="food-emoji">🍫</div>
           <h4 data-en="Artisan Cacao & Chocolate" data-es="Cacao y Chocolate Artesanal">Artisan Cacao & Chocolate</h4>
-          <p data-en="The Puerto Plata mountain province is home to some of the finest cacao farms in the world. Several operators offer bean-to-bar chocolate making experiences and tours of working cacao farms where women-run cooperatives have been producing chocolate for generations." data-es="La provincia montañosa de Puerto Plata alberga algunas de las mejores fincas de cacao del mundo. Varios operadores ofrecen experiencias de fabricación de chocolate.">The Puerto Plata mountains grow some of the world's finest cacao. Several operators offer bean-to-bar chocolate-making tours of women-run cooperatives that have produced chocolate for generations.</p>
+          <p data-en="The Puerto Plata mountain province is home to some of the finest cacao farms in the world. Several operators offer bean-to-bar chocolate making experiences and tours of working cacao farms where women-run cooperatives have been producing chocolate for generations." data-es="La provincia montañosa de Puerto Plata tiene fincas de cacao. Varios operadores ofrecen experiencias de fabricación de chocolate.">Cacao grows in the hills around Puerto Plata. Several operators offer bean-to-bar chocolate tours .</p>
         </div>
         <div class="food-card fade-in">
           <div class="food-emoji">🥤</div>
@@ -1595,7 +1573,7 @@
         <div class="food-card fade-in">
           <div class="food-emoji">🎭</div>
           <h4 data-en="Merengue & Bachata Culture" data-es="Cultura de Merengue y Bachata">Merengue & Bachata Culture</h4>
-          <p data-en="Puerto Plata's Malecón comes alive at night with merengue, and nearby Cabarete runs some of the North Coast's best Latin dance nights. Bachata was born in the DR, and hearing it live in a beachfront bar while watching the ocean is a Dominican experience unlike anything else." data-es="El Malecón de Puerto Plata cobra vida de noche con merengue, y Cabarete tiene algunas de las mejores noches de baile latino de la Costa Norte.">Puerto Plata's Malecón comes alive at night with merengue, and Cabarete hosts the North Coast's best Latin dance nights. Bachata was born in the DR — hearing it live by the ocean is unforgettable.</p>
+          <p data-en="Puerto Plata's Malecón comes alive at night with merengue, and nearby Cabarete runs some of the North Coast's best Latin dance nights. Bachata was born in the DR, and hearing it live in a beachfront bar while watching the ocean is a Dominican experience unlike anything else." data-es="El Malecón de Puerto Plata cobra vida de noche con merengue, y Cabarete tiene algunas de las mejores noches de baile latino de la Costa Norte.">Puerto Plata's Malecón comes alive at night with merengue, and Cabarete has regular Latin dance nights. Bachata was born in the DR — hearing it live by the ocean is unforgettable.</p>
         </div>
       </div>
     </div>
@@ -1627,7 +1605,7 @@
         <div class="tip-card fade-in">
           <div class="tip-num">02</div>
           <h4 data-en="Don't Drink Tap Water" data-es="No Bebas Agua del Grifo">Don't Drink Tap Water</h4>
-          <p data-en="Tap water in the Dominican Republic is not safe for drinking. Use bottled water for drinking and brushing teeth. Most hotels and restaurants provide safe water — always double check. Bottled water is cheap and available everywhere." data-es="El agua del grifo en la República Dominicana no es segura para beber. Usa agua embotellada para beber y cepillarte los dientes. Es barata y está disponible en todas partes.">Tap water is not safe for drinking or brushing teeth. Bottled water is cheap and available everywhere. Hotels and restaurants use safe water — confirm when dining locally.</p>
+          <p data-en="Tap water in the Dominican Republic is not safe for drinking. Use bottled water for drinking and brushing teeth. Most hotels and restaurants provide safe water — always double check. Bottled water is cheap and available everywhere." data-es="El agua del grifo en la República Dominicana no es segura para beber. Usa agua embotellada para beber y cepillarte los dientes. Es barata y está disponible en todas partes.">Tap water is not safe for drinking or brushing teeth. Bottled water is cheap and available everywhere. Ask about ice and washed salads at small local places.</p>
         </div>
         <div class="tip-card fade-in">
           <div class="tip-num">03</div>
@@ -1660,10 +1638,31 @@
     <div class="container">
       <div class="section-label">❓ <span data-en="Frequently Asked Questions" data-es="Preguntas Frecuentes">Frequently Asked Questions</span></div>
       <h2 data-en="Puerto Plata&lt;br/&gt;&lt;em&gt;FAQ&lt;/em&gt;" data-es="Puerto Plata&lt;br/&gt;&lt;em&gt;Preguntas Frecuentes&lt;/em&gt;">Puerto Plata<br/><em>FAQ</em></h2>
-      <p class="section-intro" data-en="Everything travelers ask before visiting Puerto Plata, Dominican Republic — answered honestly and completely." data-es="Todo lo que los viajeros preguntan antes de visitar Puerto Plata, República Dominicana — respondido de manera honesta y completa.">
-        Everything travelers ask before visiting Puerto Plata, Dominican Republic — answered honestly and completely.
+      <p class="section-intro" data-en="Everything travelers ask before visiting Puerto Plata, Dominican Republic — with sources where facts change." data-es="Todo lo que los viajeros preguntan antes de visitar Puerto Plata, República Dominicana — con fuentes donde los datos cambian.">
+        Everything travelers ask before visiting Puerto Plata, Dominican Republic — with sources where facts change.
       </p>
-      <div class="faq-list" id="faq-list"></div>
+      <div class="faq-list" id="faq-list">
+        <details class="faq-item"><summary class="faq-question">What are the best things to do in Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">The 27 Charcos de Damajagua waterfalls are the standout outing. After that: the old town with Umbrella Street, Paseo de Doña Blanca, the Amber Museum and Fortaleza San Felipe; snorkeling or diving in Sosúa; a boat trip to Cayo Arena; ATV, zip-line or horseback tours; and a day in Cabarete.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What can I do in Puerto Plata from a cruise ship?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">From Taíno Bay you can walk to the old town in about 15 minutes. Amber Cove is 5 to 7 miles from the city, so you need a taxi or a tour. The 27 waterfalls are about 30 minutes by road from both ports. Our <a href="/puerto-plata-cruise-day/">cruise day planner</a> shows what fits in your hours ashore.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What is the difference between Amber Cove and Taíno Bay?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Taíno Bay is downtown and walkable, and it is used mainly by Royal Caribbean, Norwegian, Celebrity and MSC. Amber Cove is outside the city on a highway, and it is used mainly by Carnival, Holland America and Princess. Both have pools and shops. Check your itinerary, because ships can change ports.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">Is the Puerto Plata cable car open?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">No. The teleférico has been closed since June 2024. Work on a replacement began October 3, 2026, and reopening is planned for the first quarter of 2028. Do not pay for a cable car ride today. See the <a href="/teleferico-puerto-plata/">cable car status page</a>.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">Can I do the 27 Waterfalls without a tour?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">You can reach the park on your own by taxi or rental car, but you cannot enter the canyon alone. A local guide is mandatory, and a helmet and life jacket are required. You may arrange the guide at the entrance or through a tour.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">How do I get to Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Fly into Gregorio Luperón International Airport (POP), which sits east of the city toward Sosúa, or arrive on a cruise ship at Taíno Bay or Amber Cove. Buses such as Caribe Tours also connect the city with Santiago and Santo Domingo.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">How far is Cabarete from Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">About 30 minutes east by car or taxi. Sosúa is on the way. Both work as a day trip.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What is Cayo Arena (Paradise Island)?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">A small white sandbar on a coral reef off Punta Rucia, about 1.5 hours west of Puerto Plata. You reach it by boat, usually on an organized day tour that includes snorkeling.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What is Dudu Lagoon?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">A freshwater lagoon near Cabrera, about 1.5 hours east of Puerto Plata, with blue water, limestone caves and a zip line into the lagoon. It is a full outing, not a cruise-day stop.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">Is Puerto Plata safe for tourists?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Most visits go without trouble, but take normal care. The U.S. State Department rates the whole country Level 2, exercise increased caution, because of crime (<a href="https://travel.state.gov/en/international-travel/travel-advisories/dominican-republic.html?lv=true" target="_blank" rel="noopener">advisory</a>). Use known taxis, agree fares first, keep valuables out of sight and stay on busy streets at night.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">When is the best time to visit Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">November to April is the most popular stretch for weather. June to August is windiest, which suits kitesurfers in Cabarete. Hurricane season runs June 1 to November 30. Rain can fall in any month on the north coast.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">How many days do I need in Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Three days cover the falls, the old town and a beach. Five to seven let you add Cabarete, Cayo Arena or Dudu Lagoon without rushing. Cruise visitors should pick one main activity: the falls, or the old town plus a beach.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What currency is used in Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">The Dominican peso (DOP). U.S. dollars are widely accepted at tourist businesses, but pesos usually work out better in small shops, taxis and local restaurants. Carry small bills.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What food should I try in Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Mangú with fried cheese and salami for breakfast, fresh grilled fish with tostones, sancocho if you see it on a menu, morir soñando (orange juice and milk) and chocolate made from local cacao.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">Is Puerto Plata good for families with children?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Yes. The Amber Museum, the old town and Sosúa's sheltered bay work for most ages. At the 27 waterfalls the usual minimum age is 8, and some operators take children of 7, so ask before you book.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What do I need to enter the Dominican Republic?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">If you fly in, complete the free <a href="https://eticket.migracion.gob.do/" target="_blank" rel="noopener">e-Ticket form</a> before you reach the airline counter, and carry a valid passport and a return ticket. Cruise passengers do not need the e-Ticket. The <a href="https://www.godominicanrepublic.com/travel/entry-requirements" target="_blank" rel="noopener">official entry page</a> lists no separate tourist card, and says the departure tax is included in your airline ticket.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">Can I go whale watching from Puerto Plata?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Humpback whales gather in Samaná Bay from about mid-January to late March. It is a long road trip from Puerto Plata, so consider a night there; this <a href="https://dominicanrepublicplacestovisit.com/samana-peninsula/">Samaná Peninsula guide</a> explains the options. In the 2026 season, three of the 46 permits were for boats leaving from Puerto Plata, according to <a href="https://acento.com.do/ecologia/medio-ambiente-autoriza-46-permisos-para-avistamiento-de-ballenas-en-la-temporada-2026-9605770.html" target="_blank" rel="noopener">Acento</a>. Ask any operator to show its permit.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">Will sargassum affect Puerto Plata beaches?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">It can. This brown seaweed arrives in varying amounts, mostly from spring through summer, and no beach is guaranteed to be clear. Keep a flexible plan with an inland day, such as the waterfalls or the old town.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">What can I do in Puerto Plata on a rainy day?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">The Amber Museum, a rum house visit, a chocolate workshop and the cafés around Parque Central. Skip the 27 waterfalls after heavy rain: the upper pools may be closed.</div></div></details>
+        <details class="faq-item"><summary class="faq-question">How can my business get listed on this site?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Use the email links on this page to write to us in English or Spanish. We offer clearly labeled banners and listings for tours, hotels, transport and restaurants.</div></div></details>
+      </div>
     </div>
   </section>
 
@@ -1674,9 +1673,7 @@
     <div class="container">
       <div class="section-label" style="color:var(--lime-bright);">🌴 <span data-en="Grow Your Business" data-es="Haz Crecer Tu Negocio">Grow Your Business</span></div>
       <h2 data-en="Own A Tour Business&lt;br/&gt;&lt;em&gt;In Puerto Plata?&lt;/em&gt;" data-es="¿Tienes Una Empresa de Tours&lt;br/&gt;&lt;em&gt;En Puerto Plata?&lt;/em&gt;">Own A Tour Business<br/><em>In Puerto Plata?</em></h2>
-      <p data-en="This site is being built to rank at the top of search results for 'things to do in Puerto Plata' and dozens of related adventure terms. Get your business featured in front of thousands of travelers while they're actively planning their Dominican Republic trip." data-es="Este sitio está siendo construido para posicionarse en los primeros resultados de búsqueda para 'qué hacer en Puerto Plata' y docenas de términos de aventura relacionados.">
-        This site is being built to rank for "things to do in Puerto Plata" and dozens of related adventure terms. Get your business featured in front of thousands of travelers while they're actively planning their Dominican Republic trip.
-      </p>
+      <p data-en="Show your tour, transfer or activity to people who are choosing what to do in Puerto Plata. Listings are clearly labeled as ads, and we do not promise rankings or visitor numbers." data-es="Muestra tu tour, traslado o actividad a quienes están escogiendo qué hacer en Puerto Plata. Los anuncios van identificados y no prometemos posiciones ni cantidad de visitas.">Show your tour, transfer or activity to people who are choosing what to do in Puerto Plata. Listings are clearly labeled as ads, and we do not promise rankings or visitor numbers.</p>
       <div class="advertise-perks">
         <div class="advertise-perk">
           <span>🌍</span>
@@ -1684,7 +1681,7 @@
         </div>
         <div class="advertise-perk">
           <span>📈</span>
-          <p data-en="High-Intent Pre-Trip Traffic" data-es="Tráfico Pre-Viaje de Alta Intención">High-Intent Pre-Trip Traffic</p>
+          <p data-en="Seen During Trip Planning" data-es="Visible al planear el viaje">Seen During Trip Planning</p>
         </div>
         <div class="advertise-perk">
           <span>🔗</span>
@@ -1710,7 +1707,7 @@
       <div class="footer-brand">
         <img
           class="footer-logo"
-          src="https://raw.githubusercontent.com/seniorhelper/thingstodoinpuertoplata.com/main/images/things-to-do-in-puerto-plata-logo.png"
+          src="/images/things-to-do-in-puerto-plata-logo.webp"
           alt="Things To Do In Puerto Plata Dominican Republic"
           width="240" height="52"
         />
@@ -1729,12 +1726,14 @@
           <li><a href="#areas" data-en="Areas Covered" data-es="Zonas Cubiertas">Areas Covered</a></li>
           <li><a href="#bucket-list" data-en="Plan My Trip" data-es="Planifica Mi Viaje">Plan My Trip</a></li>
           <li><a href="#faq">FAQ</a></li>
-          <li><a href="/sitemap.html" data-en="Site Map" data-es="Mapa del Sitio">Site Map</a></li>
+          <li><a href="/sitemap/" data-en="Site Map" data-es="Mapa del Sitio">Site Map</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5 data-en="Adventures" data-es="Aventuras">Adventures</h5>
         <ul>
+          <li><a href="/puerto-plata-cruise-day/" data-en="Cruise Day Planner" data-es="Día de Crucero">Cruise Day Planner</a></li>
+          <li><a href="/puerto-plata-old-town-walk/" data-en="Old Town Walk" data-es="Paseo por el Centro">Old Town Walk</a></li>
           <li><a href="/27-waterfalls-damajagua/" data-en="27 Waterfalls" data-es="27 Cascadas">27 Waterfalls</a></li>
           <li><a href="/teleferico-puerto-plata/" data-en="Cable Car Status" data-es="Estado del Teleférico">Cable Car Status</a></li>
           <li><a href="#adventures" data-en="ATV & Buggies" data-es="ATV y Buggies">ATV & Buggies</a></li>
@@ -1755,7 +1754,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 ThingsToDoInPuertoPlata.com — <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span> | <a href="/sitemap.xml">XML Sitemap</a> | <a href="/sitemap.html" data-en="HTML Sitemap" data-es="Mapa del Sitio HTML">HTML Sitemap</a> | <a href="/robots.txt">robots.txt</a></p>
+      <p>© 2026 ThingsToDoInPuertoPlata.com — <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span> | <a href="/sitemap.xml">XML Sitemap</a> | <a href="/sitemap/" data-en="HTML Sitemap" data-es="Mapa del Sitio HTML">HTML Sitemap</a> | <a href="/robots.txt">robots.txt</a></p>
       <div class="powered-by">
         🌴 <span data-en="Powered by" data-es="Desarrollado por">Powered by</span>
         <a href="https://www.eyetoad.com" target="_blank" rel="noopener nofollow">Eye To Ad Media</a>
@@ -1771,281 +1770,294 @@
   ══════════════════════════════════ -->
   <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://thingstodoinpuertoplata.com/#publisher",
+   "name": "Eye To Ad Media",
+   "url": "https://www.eyetoad.com/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://thingstodoinpuertoplata.com/#website",
+   "name": "Things To Do In Puerto Plata",
+   "url": "https://thingstodoinpuertoplata.com/",
+   "description": "Independent visitor and cruise-day guide to Puerto Plata, Dominican Republic.",
+   "inLanguage": [
+    "en",
+    "es"
+   ],
+   "publisher": {
+    "@id": "https://thingstodoinpuertoplata.com/#publisher"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://thingstodoinpuertoplata.com/#webpage",
+   "url": "https://thingstodoinpuertoplata.com/",
+   "name": "Things To Do in Puerto Plata, DR | Adventure Guide 2026",
+   "isPartOf": {
+    "@id": "https://thingstodoinpuertoplata.com/#website"
+   },
+   "about": {
+    "@id": "https://thingstodoinpuertoplata.com/#destination"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-12-22"
+  },
+  {
+   "@type": "TouristDestination",
+   "@id": "https://thingstodoinpuertoplata.com/#destination",
+   "name": "Puerto Plata, Dominican Republic",
+   "alternateName": [
+    "San Felipe de Puerto Plata",
+    "Amber Coast"
+   ],
+   "description": "City and province on the Dominican Republic's Atlantic north coast, known for the 27 waterfalls of Damajagua, its Victorian old town, two cruise ports and nearby beaches at Sosúa and Cabarete.",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "19.7931",
+    "longitude": "-70.6883"
+   },
+   "includesAttraction": [
     {
-      "@type": "WebSite",
-      "@id": "https://thingstodoinpuertoplata.com/#website",
-      "name": "Things To Do In Puerto Plata Dominican Republic",
-      "url": "https://thingstodoinpuertoplata.com/",
-      "description": "Complete guide to things to do in Puerto Plata, Dominican Republic — adventures, attractions, beaches, culture, and travel tips on the Amber Coast.",
-      "inLanguage": [
-        "en",
-        "es"
-      ],
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://thingstodoinpuertoplata.com/?s={search_term_string}",
-        "query-input": "required name=search_term_string"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Eye To Ad Media",
-        "url": "https://www.eyetoad.com",
-        "email": "sales@eyetoad.com"
-      }
+     "@type": "TouristAttraction",
+     "name": "27 Charcos de Damajagua",
+     "description": "River canyon of 27 natural pools near Imbert, visited with a mandatory guide.",
+     "url": "https://thingstodoinpuertoplata.com/27-waterfalls-damajagua/"
     },
     {
-      "@type": "TouristDestination",
-      "@id": "https://thingstodoinpuertoplata.com/#destination",
-      "name": "Puerto Plata, Dominican Republic",
-      "alternateName": [
-        "San Felipe de Puerto Plata",
-        "Silver City",
-        "Bride of the Atlantic",
-        "Amber Coast"
-      ],
-      "description": "Puerto Plata is the adventure capital of the Dominican Republic's North Coast (Amber Coast), known for the 27 Damajagua Waterfalls, Mount Isabel de Torres (cable car closed since June 2024), ATV tours, zip-lining, kitesurfing in Cabarete, and pristine beaches.",
-      "url": "https://thingstodoinpuertoplata.com/",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "19.7931",
-        "longitude": "-70.6883"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Puerto Plata",
-        "addressRegion": "Puerto Plata Province",
-        "addressCountry": "DO"
-      },
-      "touristType": [
-        "Adventure Traveler",
-        "Beach Traveler",
-        "Sports Enthusiast",
-        "Family Traveler",
-        "Cultural Traveler",
-        "Cruise Visitor"
-      ],
-      "includesAttraction": [
-        {
-          "@type": "TouristAttraction",
-          "name": "27 Charcos de Damajagua (27 Waterfalls)",
-          "description": "Series of 27 natural waterfall cascades with swimming pools carved into turquoise rock, located ~45 minutes from Puerto Plata"
-        },
-        {
-          "@type": "TouristAttraction",
-          "name": "Mount Isabel de Torres",
-          "description": "Peak of about 2,600 feet with botanical gardens and a Christ statue at the summit. The Puerto Plata cable car has been out of service since June 2024."
-        },
-        {
-          "@type": "TouristAttraction",
-          "name": "Fortaleza San Felipe",
-          "description": "Historic 16th-century military fort built in 1577 at the western tip of the Malecón"
-        },
-        {
-          "@type": "TouristAttraction",
-          "name": "Amber Museum (Museo del Ámbar)",
-          "description": "World-class amber museum in a Victorian mansion with prehistoric insect specimens"
-        },
-        {
-          "@type": "TouristAttraction",
-          "name": "Cayo Arena (Paradise Island)",
-          "description": "Small coral sandbar island with world-class snorkeling near Punta Rucia"
-        },
-        {
-          "@type": "TouristAttraction",
-          "name": "Dudu Lagoon",
-          "description": "Electric-blue freshwater cenote with limestone caves and zip line near Cabrera"
-        },
-        {
-          "@type": "TouristAttraction",
-          "name": "Sosúa Beach",
-          "description": "Protected bay 15 minutes east of Puerto Plata known for diving and snorkeling"
-        },
-        {
-          "@type": "TouristAttraction",
-          "name": "Kite Beach Cabarete",
-          "description": "Caribbean's #1 kitesurfing destination 30 minutes east of Puerto Plata"
-        }
-      ]
+     "@type": "TouristAttraction",
+     "name": "Fortaleza San Felipe",
+     "description": "16th-century fort at the end of the Malecón."
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://thingstodoinpuertoplata.com/"
-        }
-      ]
+     "@type": "TouristAttraction",
+     "name": "Museo del Ámbar",
+     "description": "Amber museum in a restored Victorian mansion downtown."
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What are the best things to do in Puerto Plata Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The top things to do in Puerto Plata include: visiting the 27 Charcos de Damajagua waterfalls (the #1 attraction), visiting Mount Isabel de Torres (the cable car is currently closed), ATV and dune buggy tours through the jungle, zip-lining, horseback riding on the beach at sunset, snorkeling and diving in Sosúa, catamaran tours to Cayo Arena (Paradise Island), exploring Dudu Lagoon's caves and blue water, Fort San Felipe, the Amber Museum, and day trips to Cabarete for kitesurfing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I get to Puerto Plata Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Puerto Plata is served by Gregorio Luperón International Airport (airport code POP), which receives direct flights from major cities across the United States, Canada, Europe, and Latin America. Cruise passengers arrive at Amber Cove or Taino Bay cruise terminals, both located minutes from downtown Puerto Plata and the main adventure circuit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are the 27 Damajagua Waterfalls worth visiting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — the 27 Charcos de Damajagua are consistently rated the top natural attraction in Puerto Plata and one of the best experiences in the entire Dominican Republic. Visitors hike 30–40 minutes through jungle to reach the falls, then jump, slide, and swim through 27 natural cascade pools carved into turquoise rock. It is physically active (moderate difficulty) and involves getting wet. Go as early as possible to avoid cruise ship crowds."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How far is Cabarete from Puerto Plata?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cabarete is approximately 30 minutes east of Puerto Plata by taxi or car. It is easily accessible as a day trip and is renowned worldwide as the Caribbean's #1 kitesurfing and windsurfing destination, with 250–300 kitable days per year. Sosúa, another popular beach town, is just 15 minutes east of Puerto Plata."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the Puerto Plata cable car open?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Puerto Plata cable car (teleférico) up Mount Isabel de Torres has been out of service since June 2024, and a replacement is reported for 2028. At the summit, visitors find botanical gardens, walking paths and a large Christ statue, so ask a local operator how to reach the top."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Puerto Plata safe for tourists?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Puerto Plata is a popular and well-established tourist destination with a long history of welcoming international visitors. The major tourist areas, cruise ports, beaches, and adventure sites are well-serviced. Standard travel precautions apply: be aware of your belongings, use reputable transportation, and stay in well-lit, populated areas at night. The city's large expat community and tourism infrastructure makes it more accessible than many Caribbean destinations."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When is the best time to visit Puerto Plata?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Puerto Plata is a year-round destination. The dry season from November through April offers the most reliable weather with lower humidity and the most visitors. June through August brings stronger trade winds, making it peak kitesurfing season in nearby Cabarete. September and October see the most rainfall as part of the Atlantic hurricane season, though Puerto Plata's North Coast geography means it's less frequently impacted than other parts of the Caribbean."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What currency is used in Puerto Plata?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The official currency is the Dominican Peso (DOP). US Dollars are widely accepted at tourist-facing businesses, hotels, restaurants, and tour operators throughout Puerto Plata. ATMs dispensing pesos are readily available, including at the airport, downtown, and in shopping areas. Credit cards are accepted at most major hotels and restaurants."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I do the 27 Waterfalls without a tour?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "While it is technically possible to reach the 27 Charcos de Damajagua independently, using a local licensed guide is strongly recommended for both safety and access to the upper falls. The site is managed by a community cooperative, requires a guide for upper sections, and the hike involves river crossings and slippery rocks. Most Puerto Plata tour operators offer guided trips to the falls, which typically include transportation and a licensed guide."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is Cayo Arena Paradise Island?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cayo Arena, also called Paradise Island, is a small white sandbar on a coral reef located off the coast near Punta Rucia, approximately 1.5 hours west of Puerto Plata. It is considered one of the finest snorkeling spots on the Dominican Republic's North Coast, with shallow turquoise water teeming with tropical fish. Access is by boat from Punta Rucia, typically as part of a catamaran tour that also includes a stop at the natural swimming pool (piscina natural) nearby."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is Dudu Lagoon and is it worth visiting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dudu Lagoon (Laguna Dudu) is a stunning freshwater cenote near Cabrera, approximately 1.5 hours east of Puerto Plata. It features electric-blue water surrounded by jungle, limestone caves with stalactites, natural swimming pools, and a zip line that drops visitors directly into the lagoon. It is considered one of the Dominican Republic's most underrated natural gems and is absolutely worth the drive for those seeking something beyond the standard beach experience."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many days should I spend in Puerto Plata?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most visitors find 5–7 days ideal for Puerto Plata. This allows time for the 27 Waterfalls, the Isabel de Torres area, at least one beach day in Sosúa or Cabarete, an ATV or zip line excursion, a catamaran trip, a Cayo Arena or Dudu Lagoon day trip, and exploration of the historic downtown. Cruise passengers with 8–10 hours in port can realistically do the 27 Waterfalls OR the cable car plus downtown — but not both comfortably in one day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What food should I try in Puerto Plata?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Must-try Dominican foods in Puerto Plata include: mangú (mashed green plantains with eggs, cheese, and salami), fresh grilled fish straight from the Atlantic (snapper, mahi-mahi, grouper), sancocho (the Dominican national stew), tostones (twice-fried green plantain slices), the iconic morir soñando drink (orange juice and cold milk), artisan cacao chocolate from local mountain farms, and a cold Presidente beer on the Malecón."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can my adventure business get listed on this site?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Use the Advertise or Contact Us links on this page to email us. The site targets high-intent pre-trip travelers searching for Puerto Plata adventures and activities. We offer featured banner placements, category-specific business listings, and standard directory entries. We communicate in both English and Spanish, making it easy for local Dominican businesses to reach international tourists."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Puerto Plata good for families?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Puerto Plata offers outstanding family-friendly experiences. The 27 Waterfalls shorter circuit suits older kids who swim. Sosúa Beach has calm, protected water perfect for children. Horseback riding operators offer beginner-friendly rides. The Amber Museum fascinates children with prehistoric insect fossils. The 27 Waterfalls are suitable for older kids and teens. Ocean World, located in Playa Cofresi near Puerto Plata, also offers dolphin and sea lion encounters that are especially popular with families."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do I need to enter the Dominican Republic as a tourist?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most visitors need a passport valid for their stay and must complete the free electronic e-Ticket form (customs and migration) before arriving and before departing; save the QR code it generates. For travelers arriving by air, the tourist card fee is included in the airline ticket for most nationalities. Entry rules can change, so confirm the current requirements for your passport before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go whale watching from Puerto Plata?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Humpback whales gather in Samaná Bay roughly from mid-January to late March each year to mate and calve. Samaná is a long day trip from Puerto Plata by road, so many visitors book an organized excursion with transport included or stay a night in the Samaná Peninsula. Choose an operator that follows the bay's whale-watching rules on distance and time with the whales."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is sargassum and will it affect Puerto Plata beaches?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sargassum is a floating brown seaweed that drifts into Caribbean and Atlantic beaches in varying amounts, usually more in the warmer months from spring through summer. Some beaches on the North Coast see it on some days and none on others, and many resorts clear it each morning. If beach time matters most, keep a flexible plan with a few beach options and inland activities like the 27 Waterfalls or the cable car."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What can I do in Puerto Plata on a rainy day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Good indoor and short-outing options include the Amber Museum downtown, the 16th-century Fortaleza San Felipe on the Malecón, a rum distillery visit, and the Victorian-era buildings and cafés around Parque Central. Rain on the North Coast often comes in short bursts, so outdoor plans can frequently resume later the same day."
-          }
-        }
-      ]
+     "@type": "TouristAttraction",
+     "name": "Pico Isabel de Torres",
+     "description": "Peak of about 2,600 feet behind the city. The cable car has been closed since June 2024.",
+     "url": "https://thingstodoinpuertoplata.com/teleferico-puerto-plata/"
     },
     {
-      "@type": "Speakable",
-      "cssSelector": [
-        ".quick-answer",
-        ".hero h1",
-        ".hero-desc"
-      ]
+     "@type": "TouristAttraction",
+     "name": "Cayo Arena",
+     "description": "Sandbar on a coral reef off Punta Rucia, reached by boat."
+    },
+    {
+     "@type": "TouristAttraction",
+     "name": "Laguna Dudú",
+     "description": "Freshwater lagoon with limestone caves near Cabrera."
+    },
+    {
+     "@type": "TouristAttraction",
+     "name": "Playa Sosúa",
+     "description": "Sheltered bay east of Puerto Plata used for swimming, snorkeling and diving."
     }
-  ]
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thingstodoinpuertoplata.com/#guides-list",
+   "name": "Puerto Plata guides",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Puerto Plata cruise day planner",
+     "url": "https://thingstodoinpuertoplata.com/puerto-plata-cruise-day/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Puerto Plata old town walk",
+     "url": "https://thingstodoinpuertoplata.com/puerto-plata-old-town-walk/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "27 Waterfalls of Damajagua",
+     "url": "https://thingstodoinpuertoplata.com/27-waterfalls-damajagua/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Puerto Plata cable car status",
+     "url": "https://thingstodoinpuertoplata.com/teleferico-puerto-plata/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thingstodoinpuertoplata.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are the best things to do in Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The 27 Charcos de Damajagua waterfalls are the standout outing. After that: the old town with Umbrella Street, Paseo de Doña Blanca, the Amber Museum and Fortaleza San Felipe; snorkeling or diving in Sosúa; a boat trip to Cayo Arena; ATV, zip-line or horseback tours; and a day in Cabarete."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can I do in Puerto Plata from a cruise ship?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From Taíno Bay you can walk to the old town in about 15 minutes. Amber Cove is 5 to 7 miles from the city, so you need a taxi or a tour. The 27 waterfalls are about 30 minutes by road from both ports. Our cruise day planner shows what fits in your hours ashore."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Amber Cove and Taíno Bay?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Taíno Bay is downtown and walkable, and it is used mainly by Royal Caribbean, Norwegian, Celebrity and MSC. Amber Cove is outside the city on a highway, and it is used mainly by Carnival, Holland America and Princess. Both have pools and shops. Check your itinerary, because ships can change ports."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the Puerto Plata cable car open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The teleférico has been closed since June 2024. Work on a replacement began October 3, 2026, and reopening is planned for the first quarter of 2028. Do not pay for a cable car ride today. See the cable car status page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I do the 27 Waterfalls without a tour?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can reach the park on your own by taxi or rental car, but you cannot enter the canyon alone. A local guide is mandatory, and a helmet and life jacket are required. You may arrange the guide at the entrance or through a tour."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get to Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fly into Gregorio Luperón International Airport (POP), which sits east of the city toward Sosúa, or arrive on a cruise ship at Taíno Bay or Amber Cove. Buses such as Caribe Tours also connect the city with Santiago and Santo Domingo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How far is Cabarete from Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About 30 minutes east by car or taxi. Sosúa is on the way. Both work as a day trip."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Cayo Arena (Paradise Island)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A small white sandbar on a coral reef off Punta Rucia, about 1.5 hours west of Puerto Plata. You reach it by boat, usually on an organized day tour that includes snorkeling."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Dudu Lagoon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A freshwater lagoon near Cabrera, about 1.5 hours east of Puerto Plata, with blue water, limestone caves and a zip line into the lagoon. It is a full outing, not a cruise-day stop."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Puerto Plata safe for tourists?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most visits go without trouble, but take normal care. The U.S. State Department rates the whole country Level 2, exercise increased caution, because of crime (advisory). Use known taxis, agree fares first, keep valuables out of sight and stay on busy streets at night."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When is the best time to visit Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "November to April is the most popular stretch for weather. June to August is windiest, which suits kitesurfers in Cabarete. Hurricane season runs June 1 to November 30. Rain can fall in any month on the north coast."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many days do I need in Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Three days cover the falls, the old town and a beach. Five to seven let you add Cabarete, Cayo Arena or Dudu Lagoon without rushing. Cruise visitors should pick one main activity: the falls, or the old town plus a beach."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What currency is used in Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Dominican peso (DOP). U.S. dollars are widely accepted at tourist businesses, but pesos usually work out better in small shops, taxis and local restaurants. Carry small bills."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What food should I try in Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mangú with fried cheese and salami for breakfast, fresh grilled fish with tostones, sancocho if you see it on a menu, morir soñando (orange juice and milk) and chocolate made from local cacao."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Puerto Plata good for families with children?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Amber Museum, the old town and Sosúa's sheltered bay work for most ages. At the 27 waterfalls the usual minimum age is 8, and some operators take children of 7, so ask before you book."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do I need to enter the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If you fly in, complete the free e-Ticket form before you reach the airline counter, and carry a valid passport and a return ticket. Cruise passengers do not need the e-Ticket. The official entry page lists no separate tourist card, and says the departure tax is included in your airline ticket."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I go whale watching from Puerto Plata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Humpback whales gather in Samaná Bay from about mid-January to late March. It is a long road trip from Puerto Plata, so consider a night there; this Samaná Peninsula guide explains the options. In the 2026 season, three of the 46 permits were for boats leaving from Puerto Plata, according to Acento. Ask any operator to show its permit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will sargassum affect Puerto Plata beaches?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can. This brown seaweed arrives in varying amounts, mostly from spring through summer, and no beach is guaranteed to be clear. Keep a flexible plan with an inland day, such as the waterfalls or the old town."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can I do in Puerto Plata on a rainy day?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Amber Museum, a rum house visit, a chocolate workshop and the cafés around Parque Central. Skip the 27 waterfalls after heavy rain: the upper pools may be closed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can my business get listed on this site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the email links on this page to write to us in English or Spanish. We offer clearly labeled banners and listings for tours, hotels, transport and restaurants."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 
@@ -2082,14 +2094,14 @@
       { emoji: '🪂', en: 'Zip-Lining Over the Jungle', es: 'Tirolina Sobre la Jungla', duration: '2-4 hrs', tip: 'Great combo with ATV tours.' },
       { emoji: '🐎', en: 'Horseback Riding on the Beach', es: 'Paseo a Caballo en la Playa', duration: '1.5-3 hrs', tip: 'Book the sunset ride for unforgettable skies.' },
       { emoji: '🕳️', en: 'Dudu Lagoon & Caves', es: 'Laguna Dudu y Cuevas', duration: 'Half-day', tip: 'Bring goggles and a waterproof camera.' },
-      { emoji: '🏝️', en: 'Cayo Arena (Paradise Island)', es: 'Cayo Arena (Isla Paraíso)', duration: 'Full day', tip: 'Go early to have the sandbar to yourself.' },
+      { emoji: '🏝️', en: 'Cayo Arena (Paradise Island)', es: 'Cayo Arena (Isla Paraíso)', duration: 'Full day', tip: 'Go early, before the midday boats.' },
       { emoji: '🤿', en: 'Scuba Diving in Sosúa', es: 'Buceo en Sosúa', duration: 'Half-day', tip: 'No experience needed — certified instructors available.' },
       { emoji: '⛵', en: 'Catamaran / Party Boat Tour', es: 'Tour en Catamarán / Barco Fiesta', duration: 'Full day', tip: 'Great for groups — ask about open bar included.' },
-      { emoji: '🏰', en: 'Fort San Felipe & Downtown', es: 'Fuerte San Felipe y Centro', duration: '2-4 hrs', tip: 'Don\'t miss Umbrella Street for photos.' },
+      { emoji: '🏰', en: 'Fort San Felipe & Downtown', es: 'Fuerte San Felipe y Centro', duration: '2-4 hrs', tip: 'Umbrella Street is on the way.' },
       { emoji: '💎', en: 'Amber Museum', es: 'Museo del Ámbar', duration: '1-2 hrs', tip: 'Combine with downtown exploration.' },
       { emoji: '🪁', en: 'Kitesurfing in Cabarete', es: 'Kitesurf en Cabarete', duration: 'Full day', tip: 'Beginners welcome — IKO-certified schools teach all levels.' },
       { emoji: '🍫', en: 'Cacao Farm & Chocolate Tour', es: 'Tour de Finca de Cacao y Chocolate', duration: '2-3 hrs', tip: 'Buy artisan chocolate directly from the farmers.' },
-      { emoji: '🌊', en: 'Playa Grande Beach Day', es: 'Día de Playa en Playa Grande', duration: 'Full day', tip: 'One of DR\'s most beautiful untouched beaches.' },
+      { emoji: '🌊', en: 'Playa Grande Beach Day', es: 'Día de Playa en Playa Grande', duration: 'Full day', tip: 'Strong surf at times, so check before you swim.' },
       { emoji: '🌅', en: 'Malecón Sunset Walk', es: 'Paseo al Atardecer por el Malecón', duration: '1-2 hrs', tip: 'End with fresh seafood at a waterfront restaurant.' }
     ];
 
@@ -2222,77 +2234,35 @@
     // FAQ DATA — BILINGUAL
     // ────────────────────────────────
     const faqData = {
-      en: [
-        { q: "What are the best things to do in Puerto Plata Dominican Republic?", a: "The top things to do in Puerto Plata include visiting the 27 Charcos de Damajagua waterfalls (the #1 attraction), visiting Mount Isabel de Torres (the cable car is currently closed), ATV and dune buggy tours through the jungle, zip-lining, horseback riding on the beach at sunset, snorkeling and diving in Sosúa, catamaran tours to Cayo Arena (Paradise Island), exploring Dudu Lagoon's caves and blue water, Fort San Felipe, the Amber Museum, and day trips to Cabarete for kitesurfing." },
-        { q: "How do I get to Puerto Plata Dominican Republic?", a: "Puerto Plata is served by Gregorio Luperón International Airport (code: POP), which receives direct flights from major cities across the United States, Canada, Europe, and Latin America. Cruise passengers arrive at Amber Cove or Taino Bay cruise terminals, both located just minutes from downtown Puerto Plata and the main adventure circuit." },
-        { q: "Are the 27 Damajagua Waterfalls worth visiting?", a: "Absolutely — the 27 Charcos de Damajagua are consistently rated the top natural attraction in Puerto Plata and one of the best experiences in the entire Dominican Republic. Visitors hike 30–40 minutes through jungle, then jump, slide, and swim through 27 natural cascade pools. Go as early as possible to avoid cruise ship crowds." },
-        { q: "Is the Puerto Plata cable car open?", a: "The Puerto Plata cable car (teleférico) up Mount Isabel de Torres has been out of service since June 2024, and a replacement is reported for 2028. At the summit: botanical gardens, walking paths and a large Christ statue. See our cable car status page for updates." },
-        { q: "How far is Cabarete from Puerto Plata?", a: "Cabarete is approximately 30 minutes east of Puerto Plata by taxi or car — easily accessible as a day trip. It is recognized worldwide as the Caribbean's #1 kitesurfing destination with 250–300 kitable days per year. Sosúa, with excellent diving, is just 15 minutes east." },
-        { q: "What is Cayo Arena (Paradise Island)?", a: "Cayo Arena, also called Paradise Island, is a small white sandbar on a coral reef near Punta Rucia, about 1.5 hours west of Puerto Plata. The shallow turquoise water teems with tropical fish — it's the finest snorkeling spot on the North Coast. Access is by boat, typically as part of a catamaran tour." },
-        { q: "What is Dudu Lagoon?", a: "Dudu Lagoon is a stunning freshwater cenote near Cabrera (~1.5 hours east of Puerto Plata), featuring electric-blue water, limestone caves with stalactites, natural swimming pools, and a zip line that drops you directly into the lagoon. One of the Dominican Republic's most underrated natural experiences." },
-        { q: "Is Puerto Plata safe for tourists?", a: "Puerto Plata is a well-established tourist destination with a long history of welcoming international visitors. Major tourist areas, cruise ports, beaches, and adventure sites are well-serviced. Standard travel precautions apply: watch your belongings, use reputable transportation, and stay in well-lit areas at night." },
-        { q: "When is the best time to visit Puerto Plata?", a: "Puerto Plata is a year-round destination. November–April (dry season) offers the most reliable weather. June–August brings the strongest trade winds — peak kitesurfing season in Cabarete. September–October sees the most rainfall. Each season has its own character and advantages." },
-        { q: "How many days should I spend in Puerto Plata?", a: "Most visitors find 5–7 days ideal — enough time for the 27 Waterfalls, the Isabel de Torres area, Sosúa or Cabarete beach days, an ATV tour, a catamaran trip, and downtown exploration. Cruise passengers with 8–10 hours in port can realistically do the waterfalls OR the cable car plus downtown, but not both comfortably in one day." },
-        { q: "What is the currency in Puerto Plata?", a: "The official currency is the Dominican Peso (DOP). US Dollars are widely accepted at hotels, restaurants, and tour operators. ATMs dispensing pesos are readily available at the airport and downtown. Credit cards are accepted at most major establishments." },
-        { q: "What food should I try in Puerto Plata?", a: "Must-try Dominican foods: mangú (mashed green plantains with eggs and fried cheese), fresh grilled Atlantic fish, sancocho (the national stew), tostones (twice-fried plantain), morir soñando (orange juice and cold milk drink), artisan cacao chocolate, and a cold Presidente beer on the Malecón." },
-        { q: "Is Puerto Plata good for families with children?", a: "Yes — Puerto Plata offers excellent family experiences. The shorter 27 Waterfalls circuit suits older kids who swim. Sosúa Beach has calm water perfect for children. The Amber Museum's prehistoric insect fossils fascinate kids. Horseback riding and the 27 Waterfalls (for older kids/teens) are family favorites. Ocean World near Playa Cofresi offers dolphin and sea lion encounters." },
-        { q: "What do I need to enter the Dominican Republic as a tourist?", a: "Most visitors need a passport valid for their stay and must complete the free electronic e-Ticket form (customs and migration) before arriving and before departing; save the QR code it generates. For travelers arriving by air, the tourist card fee is included in the airline ticket for most nationalities. Entry rules can change, so confirm the current requirements for your passport before you travel." },
-        { q: "Can I go whale watching from Puerto Plata?", a: "Humpback whales gather in Samaná Bay roughly from mid-January to late March each year to mate and calve. Samaná is a long day trip from Puerto Plata by road, so many visitors book an organized excursion with transport included or stay a night in the Samaná Peninsula. Choose an operator that follows the bay's whale-watching rules on distance and time with the whales." },
-        { q: "What is sargassum and will it affect Puerto Plata beaches?", a: "Sargassum is a floating brown seaweed that drifts into Caribbean and Atlantic beaches in varying amounts, usually more in the warmer months from spring through summer. Some beaches on the North Coast see it on some days and none on others, and many resorts clear it each morning. If beach time matters most, keep a flexible plan with a few beach options and inland activities like the 27 Waterfalls or the cable car." },
-        { q: "What can I do in Puerto Plata on a rainy day?", a: "Good indoor and short-outing options include the Amber Museum downtown, the 16th-century Fortaleza San Felipe on the Malecón, a rum distillery visit, and the Victorian-era buildings and cafés around Parque Central. Rain on the North Coast often comes in short bursts, so outdoor plans can frequently resume later the same day." },
-        { q: "How can my business get listed on this site?", a: "Use the Advertise or Contact Us links on this page to email us. We offer featured banner placements, category-specific adventure listings, hotel and restaurant spots, and standard directory entries. We communicate in both English and Spanish for local Dominican businesses." },
-        { q: "What's the difference between Amber Cove and Taino Bay cruise ports?", a: "Both are modern cruise terminals serving Puerto Plata. Amber Cove, operated by Carnival Corporation, opened in 2015 and has a resort-style pool complex at the port. Taino Bay, operated by ITM Group, opened in 2021 with shopping, restaurants, and excursion booking directly at the terminal. Both are minutes from downtown Puerto Plata and have easy access to tours and adventures." }
-      ],
       es: [
-        { q: "¿Cuáles son las mejores cosas que hacer en Puerto Plata, República Dominicana?", a: "Las mejores cosas que hacer en Puerto Plata incluyen visitar las 27 Cascadas de Damajagua (la atracción #1), visitar el Monte Isabel de Torres (el teleférico está cerrado) (el único en el Caribe), tours en ATV y buggy por la jungla, tirolinas, paseos a caballo al atardecer, snorkel y buceo en Sosúa, tours en catamarán a Cayo Arena (Isla Paraíso), explorar la Laguna Dudu, el Fuerte San Felipe, el Museo del Ámbar y excursiones a Cabarete para hacer kitesurf." },
+        { q: "¿Cuáles son las mejores cosas que hacer en Puerto Plata, República Dominicana?", a: "Las mejores cosas que hacer en Puerto Plata incluyen visitar las 27 Cascadas de Damajagua (la excursión principal), el centro histórico, tours en ATV y buggy por la jungla, tirolinas, paseos a caballo al atardecer, snorkel y buceo en Sosúa, tours en catamarán a Cayo Arena (Isla Paraíso), explorar la Laguna Dudu, el Fuerte San Felipe, el Museo del Ámbar y excursiones a Cabarete para hacer kitesurf." },
         { q: "¿Cómo llego a Puerto Plata, República Dominicana?", a: "Puerto Plata está servida por el Aeropuerto Internacional Gregorio Luperón (código: POP), que recibe vuelos directos desde las principales ciudades de Estados Unidos, Canadá, Europa y América Latina. Los pasajeros de cruceros llegan a los terminales de Amber Cove o Taino Bay, ambos ubicados a minutos del centro de Puerto Plata." },
-        { q: "¿Valen la pena las 27 Cascadas de Damajagua?", a: "Absolutamente — las 27 Cascadas de Damajagua son consistentemente calificadas como la atracción natural top de Puerto Plata. Los visitantes caminan 30–40 minutos por la jungla, luego saltan, se deslizan y nadan por 27 pozas naturales en cascada. Ve lo más temprano posible para evitar las multitudes de cruceros." },
-        { q: "¿Está abierto el teleférico de Puerto Plata?", a: "El teleférico de Puerto Plata está fuera de servicio desde junio de 2024 y se reporta un reemplazo para 2028. En la cima hay jardines botánicos, senderos y una gran estatua de Cristo; consulta con un operador local cómo llegar." },
-        { q: "¿A qué distancia está Cabarete de Puerto Plata?", a: "Cabarete está aproximadamente a 30 minutos al este de Puerto Plata en taxi o coche — fácilmente accesible como excursión de un día. Es reconocida mundialmente como el destino #1 de kitesurf del Caribe con 250–300 días de viento kitable al año. Sosúa, con excelente buceo, está a solo 15 minutos al este." },
+        { q: "¿Valen la pena las 27 Cascadas de Damajagua?", a: "Absolutamente — las 27 Cascadas de Damajagua son la excursión natural más conocida de Puerto Plata. Los visitantes caminan 30–40 minutos por la jungla, luego saltan, se deslizan y nadan por 27 pozas naturales en cascada. Ve lo más temprano posible para evitar las multitudes de cruceros." },
+        { q: "¿Está abierto el teleférico de Puerto Plata?", a: "El teleférico de Puerto Plata está fuera de servicio desde junio de 2024 y la reapertura del nuevo sistema está prevista para el primer trimestre de 2028. No pagues por un paseo en teleférico hoy." },
+        { q: "¿A qué distancia está Cabarete de Puerto Plata?", a: "Cabarete está aproximadamente a 30 minutos al este de Puerto Plata en taxi o coche — fácilmente accesible como excursión de un día. Según la IKO, tiene más de 200 días de kite al año. Sosúa, con excelente buceo, está a solo 15 minutos al este." },
         { q: "¿Qué es Cayo Arena (Isla Paraíso)?", a: "Cayo Arena, también llamada Isla Paraíso, es una pequeña barra de arena blanca sobre un arrecife de coral cerca de Punta Rucia, a unas 1.5 horas al oeste de Puerto Plata. Las aguas turquesas poco profundas están llenas de peces tropicales — es el mejor lugar de snorkel de la Costa Norte. El acceso es en barco, típicamente como parte de un tour en catamarán." },
         { q: "¿Qué es la Laguna Dudu?", a: "La Laguna Dudu es un impresionante cenote de agua dulce cerca de Cabrera (~1.5 horas al este de Puerto Plata), con agua azul eléctrico, cuevas de caliza con estalactitas, piscinas naturales y una tirolina que te lanza directamente a la laguna. Una de las experiencias naturales más subestimadas de la República Dominicana." },
         { q: "¿Es Puerto Plata seguro para los turistas?", a: "Puerto Plata es un destino turístico bien establecido con una larga historia de recibir visitantes internacionales. Las principales zonas turísticas, puertos de cruceros, playas y lugares de aventura están bien atendidos. Se aplican las precauciones de viaje estándar: cuida tus pertenencias, usa transporte de confianza y mantente en zonas bien iluminadas por la noche." },
         { q: "¿Cuándo es la mejor época para visitar Puerto Plata?", a: "Puerto Plata es un destino disponible todo el año. Noviembre–Abril (temporada seca) ofrece el clima más confiable. Junio–Agosto trae los vientos alisios más fuertes — temporada pico de kitesurf en Cabarete. Septiembre–Octubre registra más lluvia. Cada temporada tiene su propio carácter y ventajas." },
-        { q: "¿Cuántos días debo pasar en Puerto Plata?", a: "La mayoría de los visitantes consideran 5–7 días ideal — tiempo suficiente para las 27 Cascadas, la zona del Isabel de Torres, días de playa en Sosúa o Cabarete, un tour en ATV, un tour en catamarán y exploración del centro histórico. Los pasajeros de cruceros con 8–10 horas en el puerto pueden hacer las cascadas O el teleférico más el centro, pero no ambos cómodamente en un día." },
+        { q: "¿Cuántos días debo pasar en Puerto Plata?", a: "La mayoría de los visitantes consideran 5–7 días ideal — tiempo suficiente para las 27 Cascadas, la zona del Isabel de Torres, días de playa en Sosúa o Cabarete, un tour en ATV, un tour en catamarán y exploración del centro histórico. Los pasajeros de cruceros con 8–10 horas en el puerto deben escoger una actividad principal: los charcos, o el centro histórico más una playa." },
         { q: "¿Qué moneda se usa en Puerto Plata?", a: "La moneda oficial es el Peso Dominicano (DOP). Los dólares estadounidenses son ampliamente aceptados en hoteles, restaurantes y operadores de tours. Los cajeros automáticos que dispensan pesos están fácilmente disponibles en el aeropuerto y el centro. Las tarjetas de crédito se aceptan en la mayoría de los establecimientos principales." },
         { q: "¿Qué comida debo probar en Puerto Plata?", a: "Comidas dominicanas imprescindibles: mangú (puré de plátano verde con huevos y queso frito), pescado fresco atlántico a la parrilla, sancocho (el estofado nacional), tostones, morir soñando (jugo de naranja y leche fría), chocolate artesanal de cacao y una fría Presidente en el Malecón." },
         { q: "¿Es Puerto Plata bueno para familias con niños?", a: "Sí — Puerto Plata ofrece excelentes experiencias familiares. El circuito corto de las 27 Cascadas es apto para niños mayores que nadan. La playa de Sosúa tiene aguas tranquilas perfectas para los niños. Los fósiles de insectos prehistóricos del Museo del Ámbar fascinan a los pequeños. Los paseos a caballo y las 27 Cascadas (para niños mayores) son favoritos familiares." },
-        { q: "¿Qué necesito para entrar a la República Dominicana como turista?", a: "La mayoría de los visitantes necesita un pasaporte vigente durante su estadía y debe completar el formulario electrónico gratuito e-Ticket (aduanas y migración) antes de llegar y antes de salir; guarda el código QR que genera. Para quienes llegan en avión, la tarjeta de turista está incluida en el boleto aéreo para la mayoría de las nacionalidades. Las reglas pueden cambiar, así que confirma los requisitos vigentes para tu pasaporte antes de viajar." },
+        { q: "¿Qué necesito para entrar a la República Dominicana como turista?", a: "La mayoría de los visitantes necesita un pasaporte vigente durante su estadía y debe completar el formulario electrónico gratuito e-Ticket (aduanas y migración) antes de llegar y antes de salir; guarda el código QR que genera. Los pasajeros de crucero no necesitan el e-Ticket. La página oficial no menciona una tarjeta de turista aparte. Las reglas pueden cambiar, así que confirma los requisitos vigentes para tu pasaporte antes de viajar." },
         { q: "¿Puedo ver ballenas desde Puerto Plata?", a: "Las ballenas jorobadas se reúnen en la Bahía de Samaná aproximadamente desde mediados de enero hasta finales de marzo para aparearse y parir. Samaná queda a un día largo de viaje por carretera desde Puerto Plata, por eso muchos visitantes reservan una excursión con transporte incluido o pasan una noche en la península de Samaná. Elige un operador que respete las normas de distancia y tiempo con las ballenas." },
-        { q: "¿Qué es el sargazo y afecta las playas de Puerto Plata?", a: "El sargazo es un alga marrón flotante que llega a las playas del Caribe y del Atlántico en cantidades variables, normalmente más en los meses cálidos de primavera y verano. Algunas playas de la Costa Norte lo reciben ciertos días y otros no, y muchos resorts lo limpian cada mañana. Si la playa es tu prioridad, ten un plan flexible con varias playas y actividades tierra adentro como los 27 Charcos o el teleférico." },
+        { q: "¿Qué es el sargazo y afecta las playas de Puerto Plata?", a: "El sargazo es un alga marrón flotante que llega a las playas del Caribe y del Atlántico en cantidades variables, normalmente más en los meses cálidos de primavera y verano. Algunas playas de la Costa Norte lo reciben ciertos días y otros no, y muchos resorts lo limpian cada mañana. Si la playa es tu prioridad, ten un plan flexible con varias playas y actividades tierra adentro como los 27 Charcos o el centro histórico." },
         { q: "¿Qué puedo hacer en Puerto Plata un día lluvioso?", a: "Buenas opciones bajo techo o de corta duración incluyen el Museo del Ámbar en el centro, la Fortaleza San Felipe del siglo XVI en el Malecón, una visita a una destilería de ron y los edificios victorianos y cafés alrededor del Parque Central. En la Costa Norte la lluvia suele llegar en chubascos cortos, así que los planes al aire libre muchas veces pueden retomarse más tarde el mismo día." },
         { q: "¿Cómo puede mi negocio aparecer en este sitio?", a: "Usa los enlaces Anunciar o Contáctanos de esta página para escribirnos. Ofrecemos colocaciones de banners destacados, listados de aventuras por categoría, espacios de hotel y restaurante y entradas estándar en el directorio. Nos comunicamos en inglés y español." },
-        { q: "¿Cuál es la diferencia entre los puertos de cruceros Amber Cove y Taino Bay?", a: "Ambos son terminales modernos de cruceros en Puerto Plata. Amber Cove, operado por Carnival Corporation, abrió en 2015 con un complejo de piscinas estilo resort. Taino Bay, operado por ITM Group, abrió en 2021 con tiendas, restaurantes y reserva de excursiones directamente en la terminal. Ambos están a minutos del centro de Puerto Plata." }
+        { q: "¿Cuál es la diferencia entre los puertos de cruceros Amber Cove y Taino Bay?", a: "Taíno Bay está en el centro y se puede caminar a la zona histórica. Amber Cove queda de 5 a 7 millas de la ciudad, así que necesitas taxi o tour. Los dos tienen piscinas y tiendas." }
       ]
     };
 
+    const faqEnglish = (document.getElementById('faq-list') || {}).innerHTML;
     function renderFAQ(lang) {
-      const faqs = faqData[lang];
       const faqList = document.getElementById('faq-list');
       if (!faqList) return;
-      faqList.innerHTML = '';
-      faqs.forEach((faq, i) => {
-        const item = document.createElement('div');
-        item.className = 'faq-item';
-        item.id = 'faq-' + i;
-        item.innerHTML = `
-          <button class="faq-question" onclick="toggleFaq(${i})" aria-expanded="false">
-            ${faq.q}
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner">${faq.a}</div>
-          </div>
-        `;
-        faqList.appendChild(item);
-      });
-    }
-
-    function toggleFaq(i) {
-      const item = document.getElementById('faq-' + i);
-      const isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
-      if (!isOpen) item.classList.add('open');
+      if (lang === 'en') { faqList.innerHTML = faqEnglish; return; }
+      faqList.innerHTML = faqData.es.map(faq => `<details class="faq-item"><summary class="faq-question">${faq.q}<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">${faq.a}</div></div></details>`).join('');
     }
 
     // ────────────────────────────────
@@ -2311,7 +2281,6 @@
     // ────────────────────────────────
     // INIT
     // ────────────────────────────────
-    renderFAQ('en');
     renderBuilderChips('en');
   </script>
 
