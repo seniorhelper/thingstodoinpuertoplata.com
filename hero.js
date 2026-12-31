@@ -1,0 +1,3 @@
+(function(){var h=document.getElementById('hx');if(!h)return;var r=document.getElementById('hxr'),L=document.getElementById('hxl').dataset,I=[].slice.call(h.querySelectorAll('li')),o=h.querySelector('output'),F=h.querySelectorAll('.fall'),st=h.querySelector('.stay'),sent=0;
+function set(){var v=+r.value,c=0;I.forEach(function(e){var y=+e.dataset.n<=v;if(y)c++;e.className=y?'y':'n';e.lastElementChild.textContent=y?L.y:L.n});o.innerHTML='<b>'+v+'</b> '+L.h;r.setAttribute('aria-valuetext',v+' '+L.h);st.hidden=c>0;var f=c<3?0:c===3?2:c===4?3:4;F.forEach(function(e,i){e.classList.toggle('dry',i>=f)})}
+r.addEventListener('input',function(){set();if(!sent){sent=1;try{gtag('event','hero_use',{choice:r.value})}catch(e){}}});set()})();

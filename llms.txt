@@ -25,3 +25,14 @@ Fees, hours and operating status change. Pages say "as of" a date and link to of
 
 ## Primary authoritative source
 https://www.godominicanrepublic.com/
+
+## New guides, checked December 31, 2026
+- [Puerto Plata on a Rainy Day](https://thingstodoinpuertoplata.com/puerto-plata-rainy-day/): What to do in Puerto Plata when it rains: amber museum, chocolate and rum tours, what happens to the 27 waterfalls, and a half-day plan from the cruise port.
+- [Puerto Plata With Kids](https://thingstodoinpuertoplata.com/puerto-plata-with-kids/): Puerto Plata with kids, sorted by age: calm beaches, the minimum age for the 27 waterfalls, easy town stops, stroller notes and a one-day plan.
+
+## En español
+- [Qué hacer en Puerto Plata: guía 2027 con planes y horarios](https://thingstodoinpuertoplata.com/es/): Qué hacer en Puerto Plata en un día o un fin de semana: 27 Charcos, centro histórico, playas, qué está cerrado y cómo llegar desde Santiago o la capital.
+- [27 Charcos de Damajagua: precio, horario y cómo llegar](https://thingstodoinpuertoplata.com/es/27-charcos-de-damajagua/): Precio de los 27 Charcos de Damajagua para dominicanos y residentes, horario, edad mínima, rutas de 7, 12 y 27 charcos y cómo llegar en carro o guagua.
+
+## For agents
+- [guide.json](https://thingstodoinpuertoplata.com/guide.json): every page with title, summary, language and URL. Pages also register read-only WebMCP tools (search_guides, get_quick_answer).

@@ -23,7 +23,25 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 # Sitemap
 Sitemap: https://thingstodoinpuertoplata.com/sitemap.xml
 
-# Last updated: 2026-04-27
+# Last updated: 2026-12-31
